@@ -243,6 +243,26 @@ def apply_supplement(catalog, path):
     print(f"Supplément appliqué : {len(supplement)} entrées ({path})", file=sys.stderr)
 
     apply_ajouts(catalog, by_id, ajouts)
+    apply_defauts(catalog, (content.get("defauts") or {}).get("porteur") or [])
+
+
+def apply_defauts(catalog, porteurs):
+    """Porteurs par défaut (section `defauts.porteur` du supplément), appliqués à toutes les spécifications.
+
+    Un porteur de même nom sans rôle reçoit les rôles par défaut (son contact est conservé) ;
+    une spécification sans aucun porteur reçoit les porteurs par défaut. Les valeurs explicites priment."""
+    for spec in catalog["specifications"]:
+        for default in porteurs:
+            existing = next((p for p in spec["porteur"] if p.get("name") == default.get("name")), None)
+            if existing is not None:
+                if is_empty(existing.get("type")):
+                    existing["type"] = list(default.get("type") or [])
+                if is_empty(existing.get("contact")):
+                    existing["contact"] = default.get("contact")
+            elif not spec["porteur"]:
+                spec["porteur"].append({"name": default.get("name"), "contact": default.get("contact"),
+                                        "type": list(default.get("type") or [])})
+    print(f"Porteurs par défaut appliqués : {len(porteurs)}", file=sys.stderr)
 
 
 REQUIRED_AJOUT_FIELDS = ("titre", "description", "version", "dateDernierePublication")

@@ -12,6 +12,14 @@
 # Pour un tag CI-SIS : volets listés dans l'espace de publication du CI-SIS (mesures, annuaire, SAS, TDDUI, GAP,
 # téléradiologie, transmission CDA en HL7v2, PDSm, TDMI) et Document Core (futur socle documentaire).
 
+# Porteur par défaut, appliqué à toutes les spécifications (y compris les ajouts) : ANS est mainteneur, auteur
+# et point de contact. Les rôles (porteur.type) ne figurent dans aucun flux. Le contact éventuellement lu dans
+# l'ImplementationGuide de l'IG est conservé ; un porteur ou des rôles saisis explicitement ci-dessous priment.
+defauts:
+  porteur:
+    - name: ANS
+      type: [Mainteneur, Auteur, PointDeContact]
+
 specifications:
 
   # --- CDA ---
