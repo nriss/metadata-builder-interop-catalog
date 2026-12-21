@@ -1,0 +1,15 @@
+{
+    "package-id" : "ans.fhir.fr.metadata-builder-interop-catalog",
+    "version" : "0.1.0",
+    "path" : "https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog",
+    "mode" : "working",
+    "status" : "ci-build",
+    "sequence" : "STU1",
+    "title" : "Générateur du catalogue de spécifications d'interopérabilité",
+    "first" : true,
+    "desc" : "Outillage de génération du catalogue des spécifications d'interopérabilité",
+    "ci-build" : "https://nriss.github.io/metadata-builder-interop-catalog/main/ig",
+    "category" : "[todo]",
+    "introduction" : "[todo]",
+    "changes": "change-log.html"
+}
