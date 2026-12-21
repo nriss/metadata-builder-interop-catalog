@@ -149,3 +149,464 @@ specifications:
     tag: []
     categorie: [REF]
     domaine: []
+
+# ---------------------------------------------------------------------------
+# Ajouts manuels : volets CDA du CI-SIS qui ne sont pas publiés au format IG (PDF sur esante.gouv.fr).
+# Absents des package-feed.xml : le script les ajoute au catalogue tels quels (voir apply_supplement).
+# Source : https://esante.gouv.fr/offres-services/ci-sis/espace-publication (page mise à jour le 17/12/2026).
+# Exclus : les IGs CDA déjà dans les flux (document-core, tddui), CANCER-CR-ACP (obsolète, sans version),
+# et les volets non CDA (Arden, KOS, XDS, FHIR, HL7v2, annexes, transport).
+# La description reprend le titre du volet : aucune description rédigée n'est publiée sur la page.
+# ---------------------------------------------------------------------------
+
+ajouts:
+  cissis.cda.fr.structuration-minimale:
+    titre: "Structuration minimale des documents de santé"
+    description: "Structuration minimale des documents de santé"
+    version: "1.16.8"
+    dateDernierePublication: "2026-05-05"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-structuration-minimale-de-documents-de-sante"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  cissis.cda.fr.modeles-contenus:
+    titre: "Modèles de contenus CDA"
+    description: "Modèles de contenus CDA"
+    version: "3.20"
+    dateDernierePublication: "2026-12-17"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  cissis.cda.fr.anest-cr-cpa:
+    titre: "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique"
+    description: "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique"
+    version: "2022.01"
+    dateDernierePublication: "2022-12-06"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-compte-rendu-consultation-pr%C3%A9-anesth%C3%A9sique"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [ANEST]
+    domaine: []
+  cissis.cda.fr.anest-cr-anest:
+    titre: "ANEST-CR-ANEST - Compte-rendu d'anesthésie"
+    description: "ANEST-CR-ANEST - Compte-rendu d'anesthésie"
+    version: "2022.01"
+    dateDernierePublication: "2022-12-06"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-compte-rendu-anesth%C3%A9sie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [ANEST]
+    domaine: []
+  cissis.cda.fr.avc:
+    titre: "AVC - Accident vasculaire cérébral"
+    description: "AVC - Accident vasculaire cérébral"
+    version: "2022.01"
+    dateDernierePublication: "2025-09-18"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [AVC]
+    domaine: []
+  cissis.cda.fr.bio-trod:
+    titre: "BIO-TROD - Test rapide d'orientation diagnostique"
+    description: "BIO-TROD - Test rapide d'orientation diagnostique"
+    version: "2024.01"
+    dateDernierePublication: "2026-11-10"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-bio-trod"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [BIO]
+    domaine: [PathologyLaboratoryMedicine]
+  cissis.cda.fr.bio-cr-bio:
+    titre: "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale"
+    description: "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale"
+    version: "2024.01"
+    dateDernierePublication: "2026-04-14"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [BIO]
+    domaine: [PathologyLaboratoryMedicine]
+  cissis.cda.fr.cancer-cr-gm:
+    titre: "CANCER-CR-GM - Compte-rendu de génétique moléculaire"
+    description: "CANCER-CR-GM - Compte-rendu de génétique moléculaire"
+    version: "2022.01"
+    dateDernierePublication: "2022-12-06"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-cr-gm-compte-rendu-de-genetique-moleculaire"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CANCER]
+    domaine: []
+  cissis.cda.fr.cancer-d2lm:
+    titre: "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie"
+    description: "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie"
+    version: "2022.01"
+    dateDernierePublication: "2025-03-12"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-cancer-d2lm-dematerialisation-de-la-seconde-lecture-de-mammographie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CANCER]
+    domaine: []
+  cissis.cda.fr.cancer-frcp:
+    titre: "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire"
+    description: "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire"
+    version: "2025.01"
+    dateDernierePublication: "2025-08-27"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-frcp-fiche-de-reunion-de-concertation-pluridisciplinaire"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CANCER]
+    domaine: []
+  cissis.cda.fr.cancer-pps:
+    titre: "CANCER-PPS - Programme personnalisé de soins en cancérologie"
+    description: "CANCER-PPS - Programme personnalisé de soins en cancérologie"
+    version: "2025.01"
+    dateDernierePublication: "2025-08-27"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CANCER]
+    domaine: []
+  cissis.cda.fr.card-f-prc:
+    titre: "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie"
+    description: "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie"
+    version: "2022.01"
+    dateDernierePublication: "2025-03-25"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-card-f-prc-cardiologie-fiches-patient-risque-en-cardiologie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CARD]
+    domaine: []
+  cissis.cda.fr.cnam-hr:
+    titre: "CNAM-HR - Données de remboursement"
+    description: "CNAM-HR - Données de remboursement"
+    version: "2021.01"
+    dateDernierePublication: "2024-05-17"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-cnam-hr-historique-des-remboursements"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [REMB]
+    domaine: []
+  cissis.cda.fr.cse-cs8:
+    titre: "CSE-CS8 - 1er certificat de santé de l'enfant"
+    description: "CSE-CS8 - 1er certificat de santé de l'enfant"
+    version: "2026.01"
+    dateDernierePublication: "2026-07-23"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CSE]
+    domaine: []
+  cissis.cda.fr.cse-cs9:
+    titre: "CSE-CS9 - 2ème certificat de santé de l'enfant"
+    description: "CSE-CS9 - 2ème certificat de santé de l'enfant"
+    version: "2025.01"
+    dateDernierePublication: "2026-07-23"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CSE]
+    domaine: []
+  cissis.cda.fr.cse-cs24:
+    titre: "CSE-CS24 - 3ème certificat de santé de l'enfant"
+    description: "CSE-CS24 - 3ème certificat de santé de l'enfant"
+    version: "2025.01"
+    dateDernierePublication: "2026-09-04"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CSE]
+    domaine: []
+  cissis.cda.fr.cse-mde:
+    titre: "CSE-MDE - Mesures de l'enfant"
+    description: "CSE-MDE - Mesures de l'enfant"
+    version: "2023.01"
+    dateDernierePublication: "2023-03-07"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-cse-mesures-de-lenfant"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [CSE]
+    domaine: []
+  cissis.cda.fr.dlu:
+    titre: "DLU - Dossier de liaison d'urgence"
+    description: "DLU - Dossier de liaison d'urgence"
+    version: "2025.01"
+    dateDernierePublication: "2025-11-18"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-dlu-dossier-de-liaison-durgence"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: []
+    domaine: []
+  cissis.cda.fr.ep-med-dm:
+    titre: "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)"
+    description: "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)"
+    version: "2024.01"
+    dateDernierePublication: "2024-11-18"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-eprescription-de-produits-de-sante-medicaments-etou-dispositifs-medicaux"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [DISP]
+    domaine: [Pharmacy]
+  cissis.cda.fr.edisp-med:
+    titre: "eDisp-MED - eDispensation de médicaments"
+    description: "eDisp-MED - eDispensation de médicaments"
+    version: "2024.01"
+    dateDernierePublication: "2024-11-21"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-edispensation-de-medicaments"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [DISP]
+    domaine: [Pharmacy]
+  cissis.cda.fr.idl:
+    titre: "IDL - Informations de liaison"
+    description: "IDL - Informations de liaison"
+    version: "2022.01"
+    dateDernierePublication: "2022-12-06"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-idl-informations-de-liaison"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: []
+    domaine: []
+  cissis.cda.fr.img-da-img:
+    titre: "IMG-DA-IMG - Demande d'actes d'imagerie"
+    description: "IMG-DA-IMG - Demande d'actes d'imagerie"
+    version: "2024.01"
+    dateDernierePublication: "2024-02-20"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-img-demande-dactes-dimagerie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [IMG]
+    domaine: [Radiology]
+  cissis.cda.fr.img-cr-img:
+    titre: "IMG-CR-IMG - Compte-rendu d'imagerie"
+    description: "IMG-CR-IMG - Compte-rendu d'imagerie"
+    version: "2024.01"
+    dateDernierePublication: "2025-12-12"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-imagerie-cr-imagerie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [IMG]
+    domaine: [Radiology]
+  cissis.cda.fr.ips-fr:
+    titre: "IPS-FR - Synthèse médicale"
+    description: "IPS-FR - Synthèse médicale"
+    version: "2024.01"
+    dateDernierePublication: "2025-10-13"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-synthese-medicale"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  cissis.cda.fr.obp:
+    titre: "OBP - Obstétrique et périnatalité"
+    description: "OBP - Obstétrique et périnatalité"
+    version: "2024.01"
+    dateDernierePublication: "2024-01-03"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-obp-obstetrique-et-perinatalite"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [OBP]
+    domaine: []
+  cissis.cda.fr.oph-bre:
+    titre: "OPH-BRE - Ophtalmologie - Bilan de réfraction"
+    description: "OPH-BRE - Ophtalmologie - Bilan de réfraction"
+    version: "2022.02"
+    dateDernierePublication: "2022-12-21"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-oph-bre"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [OPH]
+    domaine: [EyeCare]
+  cissis.cda.fr.oph-cr-rtn:
+    titre: "OPH-CR-RTN - Compte-rendu de rétinographie"
+    description: "OPH-CR-RTN - Compte-rendu de rétinographie"
+    version: "2022.01"
+    dateDernierePublication: "2022-12-06"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-oph-cr-rtn-compte-rendu-de-retinographie"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [OPH]
+    domaine: [EyeCare]
+  cissis.cda.fr.sdm-mr:
+    titre: "SDM-MR - Set de données - maladies rares"
+    description: "SDM-MR - Set de données - maladies rares"
+    version: "2025.01"
+    dateDernierePublication: "2025-12-10"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-sdm-mr-set-de-donnees-minimum-maladies-rares"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: []
+    domaine: []
+  cissis.cda.fr.tlm:
+    titre: "TLM - Télémédecine"
+    description: "TLM - Télémédecine"
+    version: "2026.01"
+    dateDernierePublication: "2026-05-05"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-tlm-telemedecine"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [TLM]
+    domaine: []
+  cissis.cda.fr.vac:
+    titre: "VAC - Vaccination"
+    description: "VAC - Vaccination"
+    version: "2023.01"
+    dateDernierePublication: "2026-03-02"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/node/12535"
+    porteur:
+      - name: ANS
+        contact: null
+        type: []
+    tag: [CI-SIS]
+    categorie: [VAC]
+    domaine: []

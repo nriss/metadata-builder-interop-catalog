@@ -239,6 +239,30 @@ def apply_supplement(catalog, path):
                 spec[key] = value
     print(f"Supplément appliqué : {len(supplement)} entrées ({path})", file=sys.stderr)
 
+    # Ajouts : spécifications absentes des flux (ex. volets CDA publiés en PDF), saisies à la main.
+    with open(path, encoding="utf-8") as f:
+        ajouts = (yaml.safe_load(f) or {}).get("ajouts") or {}
+    for ident, extra in ajouts.items():
+        if ident in by_id:
+            print(f"AVERTISSEMENT: ajout ignoré, identifiant déjà présent : {ident}", file=sys.stderr)
+            continue
+        spec = {
+            "titre": None, "description": None, "dateDernierePublication": None,
+            "identifiant": ident, "version": None,
+            "liens": {"historique": None, "ciBuild": None, "source": None, "specification": None},
+            "standard": [], "tag": [], "categorie": [], "domaine": [], "porteur": [],
+        }
+        for key, value in (extra or {}).items():
+            if key not in SUPPLEMENT_FIELDS:
+                print(f"AVERTISSEMENT: ajout : champ inconnu {key} pour {ident}", file=sys.stderr)
+            elif key == "liens":
+                spec["liens"].update(value)
+            else:
+                spec[key] = value
+        catalog["specifications"].append(spec)
+        by_id[ident] = spec
+    print(f"Ajouts manuels : {len(ajouts)} entrées", file=sys.stderr)
+
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
