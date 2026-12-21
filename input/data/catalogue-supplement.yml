@@ -3,7 +3,7 @@
 #
 # Codes autorisés (voir l'IG https://nriss.github.io/metadata-interop-catalog/main/ig/) :
 #   tag       : CI-SIS
-#   categorie : ANEST, AVC, BIO, CANCER, CARD, CSE, DISP, HOP, IMG, MS, OBP, OPH, PROJ, REF, REMB, TLM, VAC
+#   categorie : ANEST, AVC, BIO, CANCER, CARD, CSE, DISP, DM, IMG, MS, OBP, OPH, PROJ, REF, REMB, TLM, VAC
 #   domaine   : ITInfrastructure, PatientCareCoordination, PathologyLaboratoryMedicine, Pharmacy, Radiology,
 #               EyeCare, QualityResearchPublicHealth, Devices, ArdenSyntax
 #
@@ -107,7 +107,7 @@ specifications:
     domaine: [ITInfrastructure]          # traçabilité des événements (audit)
   ans.fhir.fr.tdmi:
     tag: [CI-SIS]
-    categorie: [HOP]
+    categorie: [DM]
     domaine: [Devices]
   ans.fhir.fr.telesurveillance:
     tag: []
