@@ -1,0 +1,821 @@
+{
+  "resourceType": "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list",
+  "specifications": [
+    {
+      "titre": null,
+      "description": "Première publication en concertation publique du volet CDA du guide d'implémentation Document Core.",
+      "dateDernierePublication": "2026-11-17",
+      "identifiant": "ans.cda.fr.document-core",
+      "version": "0.1.0-ballot",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/cda/document-core/"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu CDA et le transport des données DUI d'un logiciel DUI (SSIAD) vers un SI tiers.",
+      "dateDernierePublication": "2025-08-01",
+      "identifiant": "ans.cda.fr.tddui",
+      "version": "1.0.1",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/cda/tddui/"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Guide d'implémentation 1.1.0 de l'API annuaire santé",
+      "dateDernierePublication": "2025-04-14",
+      "identifiant": "ans.fhir.fr.annuaire",
+      "version": "1.1.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/annuaire/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Publication 3.0.1 du guide d'implémentation cahier de liaison",
+      "dateDernierePublication": "2026-07-21",
+      "identifiant": "ans.fhir.fr.cdl",
+      "version": "3.0.1",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/cdl/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Publication 2.0.1 du guide d'implémentation cercle de soins",
+      "dateDernierePublication": "2025-11-17",
+      "identifiant": "ans.fhir.fr.cds",
+      "version": "2.0.1",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/cds/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Première publication en concertation publique du volet FHIR du guide d'implémentation Document Core.",
+      "dateDernierePublication": "2026-11-17",
+      "identifiant": "ans.fhir.fr.document-core",
+      "version": "0.1.0-ballot",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/document-core/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Implementation Guide de l'API FHIR pour le projet ECLAIRE. L'objectif de cet Implementation Guide est de définir les spécifications de l’API REST (FHIR) pour interroger la base de données ECLAIRE qui recensera les essais cliniques.",
+      "dateDernierePublication": "2024-02-26",
+      "identifiant": "ans.fhir.fr.eclaire",
+      "version": "0.3.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/eclaire/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Première publication en concertation publique de ce guide d'implémentation sur la prescription électronique de médicaments",
+      "dateDernierePublication": "2026-05-11",
+      "identifiant": "ans.fhir.fr.eprescription",
+      "version": "1.1.0-ballot",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/eprescription/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Première version de la documentation du volet CI-SIS Gestion d'Agendas Partagés au format IG.",
+      "dateDernierePublication": "2024-04-29",
+      "identifiant": "ans.fhir.fr.gap",
+      "version": "3.0.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/gap/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Publication 3.2.0 du guide d'implémentation Mesures de Santé",
+      "dateDernierePublication": "2026-02-18",
+      "identifiant": "ans.fhir.fr.mesures",
+      "version": "3.2.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/mesures/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Guide d'implémentation 0.1.0 de l'API Messagerie Sécurisée de Santé (MSSanté)",
+      "dateDernierePublication": "2026-10-09",
+      "identifiant": "ans.fhir.fr.mss",
+      "version": "0.1.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/mss/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce guide décrit les mechanismes de notification d'évènements.",
+      "dateDernierePublication": "2026-03-13",
+      "identifiant": "ans.fhir.fr.nde",
+      "version": "3.0.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/nde/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Guide d`Implémentation FHIR de partage de documents de santé en mobilité.",
+      "dateDernierePublication": "2026-01-15",
+      "identifiant": "ans.fhir.fr.pdsm",
+      "version": "3.1.1",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/pdsm/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "release 0.7.0",
+      "dateDernierePublication": "2026-04-29",
+      "identifiant": "ans.fhir.fr.ror",
+      "version": "0.7.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/ror/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Première release du guide d'implémentation FHIR du Référentiel Unique de l'Interopérabilité du Médicament (RUIM)",
+      "dateDernierePublication": "2026-03-30",
+      "identifiant": "ans.fhir.fr.ruim",
+      "version": "0.0.1",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/ruim/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Publication 1.2.0 du guide d'implémentation Service d'accès aux soins. Cette release ajoute la spécification de redescente des informations de RDV aux LRM",
+      "dateDernierePublication": "2025-11-24",
+      "identifiant": "ans.fhir.fr.sas",
+      "version": "1.2.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/sas/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce document présente les spécifications techniques du volet « SI-ESMS » (ST SI-ESMS). Ces dernières spécifient les échanges d’information entre le Système d’Information de Suivi des Orientations (SI-SdO) et le Système d'Information des Etablissements et Services Médico-Sociaux (SI-ESMS) suite à une notification de décision d’orientation prise par la Commission des Droits et de l’Autonomie des Personnes Handicapées (CDAPH).",
+      "dateDernierePublication": "2026-06-29",
+      "identifiant": "ans.fhir.fr.sdo",
+      "version": "4.0.7",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/sdo/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu et le transport des données DUI d'un logiciel DUI vers un autre logiciel DUI ou un SI tiers.",
+      "dateDernierePublication": "2026-07-22",
+      "identifiant": "ans.fhir.fr.tddui",
+      "version": "2.4.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tddui/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce guide décrit les échanges de données de santé dans le domaine de la traçabilité des événements",
+      "dateDernierePublication": "2026-03-13",
+      "identifiant": "ans.fhir.fr.tde",
+      "version": "2.0.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tde/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce guide d’implémentation (IG) décrit les mécanismes d’interopérabilité permettant d’assurer la traçabilité des dispositifs médicaux implantables (DMI) au sein d’un établissement de santé.",
+      "dateDernierePublication": "2026-03-05",
+      "identifiant": "ans.fhir.fr.tdmi",
+      "version": "3.0.0-ballot",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tdmi/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Publication 0.1.0 du guide d'implémentation télésurveillance",
+      "dateDernierePublication": "2024-10-10",
+      "identifiant": "ans.fhir.fr.telesurveillance",
+      "version": "0.1.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/telesurveillance/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Version intégrant le traitement de retours de [concertation](https://participez.esante.gouv.fr/project/mise-a-jour-de-la-gouvernance-et-de-la-doctrine-du-ci-sis/presentation/presentation)",
+      "dateDernierePublication": "2025-06-30",
+      "identifiant": "ans.fr.doctrine",
+      "version": "0.1.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/doctrine/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Première publication en concertation publique du volet modèle métier du guide d'implémentation Document Core.",
+      "dateDernierePublication": "2026-11-18",
+      "identifiant": "ans.fr.document-core",
+      "version": "0.1.0-ballot",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/document-core/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Documentation des guides d'implémentation de l'ANS",
+      "dateDernierePublication": "2026-06-18",
+      "identifiant": "ans.fr.documentation",
+      "version": "0.1.11",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/documentation/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Le Modèle des Objets de Santé (MOS) est le référentiel socle de l'interopérabilité en santé en France. Il décrit de manière homogène et neutre vis-à-vis des technologies les concepts métiers partagés entre les systèmes d'information de santé : professionnels, structures, personnes prises en charge, dispositifs médicaux, etc.",
+      "dateDernierePublication": "2026-04-20",
+      "identifiant": "ans.fr.mos",
+      "version": "0.1.0-ballot",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/mos/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "version de janvier  2025",
+      "dateDernierePublication": "2025-02-11",
+      "identifiant": "ans.fr.nos",
+      "version": "1.5.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/nos/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Version post-concertation pour mise en œuvre. Ce guide présente les spécifications fonctionnelles et techniques du volet Portabilité des données des Logiciels de Gestion de Cabinet (LGC). Ces dernières spécifient la structure d'une archive de Portabilité échangée entre deux logiciels",
+      "dateDernierePublication": "2026-12-18",
+      "identifiant": "ans.fr.pdlgc",
+      "version": "0.1.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/pdlgc/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Prise en compte des demandes de changements sur les flux OAUTH2 : ajout de l'attribut cnf dans l'acces token API (certificate binding),suppression de l'attribut nonce dans l'access token API, correction sur la valeur de l'attribut subject_token_type dans la requête OAUTH2 token exchange, ajout d'une précision sur la valeur de l'attribut aud dans l'access token API, suppression du paramètre Authorization Basic de la requête OAUTH2 token exchange",
+      "dateDernierePublication": "2023-12-05",
+      "identifiant": "ans.fr.securisation-transport",
+      "version": "1.2.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/securisation-transport/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Version octobre 2026",
+      "dateDernierePublication": "2026-11-02",
+      "identifiant": "ans.fr.terminologies",
+      "version": "1.15.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/terminologies/"
+      },
+      "standard": [],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Ce guide décrit les échanges de données de santé dans le domaine de la téléradiologie",
+      "dateDernierePublication": "2026-06-12",
+      "identifiant": "ans.hl7v2.fr.teleradiologie",
+      "version": "0.2.0",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/hl7v2/teleradiologie/"
+      },
+      "standard": [
+        "HL7v2"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Nouvelle version mineure du volet transmission au LPS d'un document CDA provenant d'un courriel MSSanté.",
+      "dateDernierePublication": "2025-03-04",
+      "identifiant": "ans.hl7v2.fr.trans-cda-mss",
+      "version": "1.1.2",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-mss/"
+      },
+      "standard": [
+        "HL7v2"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    },
+    {
+      "titre": null,
+      "description": "Nouvelle version mineure du volet transmission d'un document CDA-R2 en HL7v2.",
+      "dateDernierePublication": "2025-03-04",
+      "identifiant": "ans.hl7v2.fr.trans-cda-r2",
+      "version": "2.1.2",
+      "liens": {
+        "historique": null,
+        "ciBuild": null,
+        "source": null,
+        "specification": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-r2/"
+      },
+      "standard": [
+        "HL7v2"
+      ],
+      "tag": [],
+      "categorie": [],
+      "domaine": [],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": null,
+          "type": []
+        }
+      ]
+    }
+  ]
+}
