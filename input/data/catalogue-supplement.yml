@@ -157,6 +157,11 @@ specifications:
 # Exclus : les IGs CDA déjà dans les flux (document-core, tddui), CANCER-CR-ACP (obsolète, sans version),
 # et les volets non CDA (Arden, KOS, XDS, FHIR, HL7v2, annexes, transport).
 # La description reprend le titre du volet : aucune description rédigée n'est publiée sur la page.
+# Vérifié le 21/12/2026 contre la page source : lien, version et date de chacun des 30 volets (VAC pointe vers
+# node/12535, tel que publié sur la page).
+# Quand un de ces volets passera au format IG, il apparaîtra dans un package-feed.xml sous un autre identifiant :
+# supprimer alors l'entrée correspondante ci-dessous, sinon la spécification sera en double dans le catalogue.
+# Champs obligatoires : titre, description, version, dateDernierePublication, liens.specification (contrôlés par le script).
 # ---------------------------------------------------------------------------
 
 ajouts:
