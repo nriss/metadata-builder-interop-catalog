@@ -211,8 +211,8 @@ ajouts:
     categorie: [REF]
     domaine: []
   ANEST-COMPTE-RENDU-DE-CONSULTATION-PRE-ANESTHESIQUE:
-    titre: "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique"
-    description: "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique"
+    titre: "Compte-rendu de consultation pré-anesthésique"
+    description: "Compte-rendu de consultation pré-anesthésique"
     version: "2022.01"
     dateDernierePublication: "2022-12-06"
     standard: [CDA]
@@ -226,8 +226,8 @@ ajouts:
     categorie: [ANEST]
     domaine: []
   ANEST-COMPTE-RENDU-D-ANESTHESIE:
-    titre: "ANEST-CR-ANEST - Compte-rendu d'anesthésie"
-    description: "ANEST-CR-ANEST - Compte-rendu d'anesthésie"
+    titre: "Compte-rendu d'anesthésie"
+    description: "Compte-rendu d'anesthésie"
     version: "2022.01"
     dateDernierePublication: "2022-12-06"
     standard: [CDA]
@@ -241,8 +241,8 @@ ajouts:
     categorie: [ANEST]
     domaine: []
   AVC:
-    titre: "AVC - Accident vasculaire cérébral"
-    description: "AVC - Accident vasculaire cérébral"
+    titre: "Accident vasculaire cérébral"
+    description: "Accident vasculaire cérébral"
     version: "2022.01"
     dateDernierePublication: "2025-09-18"
     standard: [CDA]
@@ -256,8 +256,8 @@ ajouts:
     categorie: [AVC]
     domaine: []
   BIO-TROD:
-    titre: "BIO-TROD - Test rapide d'orientation diagnostique"
-    description: "BIO-TROD - Test rapide d'orientation diagnostique"
+    titre: "Test rapide d'orientation diagnostique"
+    description: "Test rapide d'orientation diagnostique"
     version: "2024.01"
     dateDernierePublication: "2026-11-10"
     standard: [CDA]
@@ -271,8 +271,8 @@ ajouts:
     categorie: [BIO]
     domaine: [PathologyLaboratoryMedicine]
   BIO-CR-BIO:
-    titre: "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale"
-    description: "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale"
+    titre: "Compte-rendu d'examens de biologie médicale"
+    description: "Compte-rendu d'examens de biologie médicale"
     version: "2024.01"
     dateDernierePublication: "2026-04-14"
     standard: [CDA]
@@ -301,8 +301,8 @@ ajouts:
     categorie: [CANCER]
     domaine: []
   CANCER-D2LM:
-    titre: "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie"
-    description: "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie"
+    titre: "Dématérialisation de la seconde lecture de mammographie"
+    description: "Dématérialisation de la seconde lecture de mammographie"
     version: "2022.01"
     dateDernierePublication: "2025-03-12"
     standard: [CDA]
@@ -316,8 +316,8 @@ ajouts:
     categorie: [CANCER]
     domaine: []
   CANCER-FRCP:
-    titre: "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire"
-    description: "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire"
+    titre: "Fiche de réunion de concertation pluridisciplinaire"
+    description: "Fiche de réunion de concertation pluridisciplinaire"
     version: "2025.01"
     dateDernierePublication: "2025-08-27"
     standard: [CDA]
@@ -331,8 +331,8 @@ ajouts:
     categorie: [CANCER]
     domaine: []
   CANCER-PPS:
-    titre: "CANCER-PPS - Programme personnalisé de soins en cancérologie"
-    description: "CANCER-PPS - Programme personnalisé de soins en cancérologie"
+    titre: "Programme personnalisé de soins en cancérologie"
+    description: "Programme personnalisé de soins en cancérologie"
     version: "2025.01"
     dateDernierePublication: "2025-08-27"
     standard: [CDA]
@@ -346,8 +346,8 @@ ajouts:
     categorie: [CANCER]
     domaine: []
   CARD-F-PRC:
-    titre: "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie"
-    description: "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie"
+    titre: "Cardiologie : Fiches patient à risque en cardiologie"
+    description: "Cardiologie : Fiches patient à risque en cardiologie"
     version: "2022.01"
     dateDernierePublication: "2025-03-25"
     standard: [CDA]
@@ -361,8 +361,8 @@ ajouts:
     categorie: [CARD]
     domaine: []
   CNAM-HR:
-    titre: "CNAM-HR - Données de remboursement"
-    description: "CNAM-HR - Données de remboursement"
+    titre: "Données de remboursement"
+    description: "Données de remboursement"
     version: "2021.01"
     dateDernierePublication: "2024-05-17"
     standard: [CDA]
@@ -376,8 +376,8 @@ ajouts:
     categorie: [REMB]
     domaine: []
   CSE-CS8:
-    titre: "CSE-CS8 - 1er certificat de santé de l'enfant"
-    description: "CSE-CS8 - 1er certificat de santé de l'enfant"
+    titre: "1er certificat de santé de l'enfant"
+    description: "1er certificat de santé de l'enfant"
     version: "2026.01"
     dateDernierePublication: "2026-07-23"
     standard: [CDA]
@@ -391,8 +391,8 @@ ajouts:
     categorie: [CSE]
     domaine: []
   CSE-CS9:
-    titre: "CSE-CS9 - 2ème certificat de santé de l'enfant"
-    description: "CSE-CS9 - 2ème certificat de santé de l'enfant"
+    titre: "2ème certificat de santé de l'enfant"
+    description: "2ème certificat de santé de l'enfant"
     version: "2025.01"
     dateDernierePublication: "2026-07-23"
     standard: [CDA]
@@ -406,8 +406,8 @@ ajouts:
     categorie: [CSE]
     domaine: []
   CSE-CS24:
-    titre: "CSE-CS24 - 3ème certificat de santé de l'enfant"
-    description: "CSE-CS24 - 3ème certificat de santé de l'enfant"
+    titre: "3ème certificat de santé de l'enfant"
+    description: "3ème certificat de santé de l'enfant"
     version: "2025.01"
     dateDernierePublication: "2026-09-04"
     standard: [CDA]
@@ -421,8 +421,8 @@ ajouts:
     categorie: [CSE]
     domaine: []
   CSE-MDE:
-    titre: "CSE-MDE - Mesures de l'enfant"
-    description: "CSE-MDE - Mesures de l'enfant"
+    titre: "Mesures de l'enfant"
+    description: "Mesures de l'enfant"
     version: "2023.01"
     dateDernierePublication: "2023-03-07"
     standard: [CDA]
@@ -436,8 +436,8 @@ ajouts:
     categorie: [CSE]
     domaine: []
   DLU:
-    titre: "DLU - Dossier de liaison d'urgence"
-    description: "DLU - Dossier de liaison d'urgence"
+    titre: "Dossier de liaison d'urgence"
+    description: "Dossier de liaison d'urgence"
     version: "2025.01"
     dateDernierePublication: "2025-11-18"
     standard: [CDA]
@@ -451,8 +451,8 @@ ajouts:
     categorie: []
     domaine: []
   eP-MED-DM:
-    titre: "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)"
-    description: "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)"
+    titre: "ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)"
+    description: "ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)"
     version: "2024.01"
     dateDernierePublication: "2024-11-18"
     standard: [CDA]
@@ -466,8 +466,8 @@ ajouts:
     categorie: [DISP]
     domaine: [Pharmacy]
   eDisp-MED:
-    titre: "eDisp-MED - eDispensation de médicaments"
-    description: "eDisp-MED - eDispensation de médicaments"
+    titre: "eDispensation de médicaments"
+    description: "eDispensation de médicaments"
     version: "2024.01"
     dateDernierePublication: "2024-11-21"
     standard: [CDA]
@@ -481,8 +481,8 @@ ajouts:
     categorie: [DISP]
     domaine: [Pharmacy]
   IDL:
-    titre: "IDL - Informations de liaison"
-    description: "IDL - Informations de liaison"
+    titre: "Informations de liaison"
+    description: "Informations de liaison"
     version: "2022.01"
     dateDernierePublication: "2022-12-06"
     standard: [CDA]
@@ -496,8 +496,8 @@ ajouts:
     categorie: []
     domaine: []
   IMG-DA-IMG:
-    titre: "IMG-DA-IMG - Demande d'actes d'imagerie"
-    description: "IMG-DA-IMG - Demande d'actes d'imagerie"
+    titre: "Demande d'actes d'imagerie"
+    description: "Demande d'actes d'imagerie"
     version: "2024.01"
     dateDernierePublication: "2024-02-20"
     standard: [CDA]
@@ -511,8 +511,8 @@ ajouts:
     categorie: [IMG]
     domaine: [Radiology]
   IMG-CR-IMG:
-    titre: "IMG-CR-IMG - Compte-rendu d'imagerie"
-    description: "IMG-CR-IMG - Compte-rendu d'imagerie"
+    titre: "Compte-rendu d'imagerie"
+    description: "Compte-rendu d'imagerie"
     version: "2024.01"
     dateDernierePublication: "2025-12-12"
     standard: [CDA]
@@ -526,8 +526,8 @@ ajouts:
     categorie: [IMG]
     domaine: [Radiology]
   IPS-FR:
-    titre: "IPS-FR - Synthèse médicale"
-    description: "IPS-FR - Synthèse médicale"
+    titre: "Synthèse médicale"
+    description: "Synthèse médicale"
     version: "2024.01"
     dateDernierePublication: "2025-10-13"
     standard: [CDA]
@@ -541,8 +541,8 @@ ajouts:
     categorie: [REF]
     domaine: []
   OBP:
-    titre: "OBP - Obstétrique et périnatalité"
-    description: "OBP - Obstétrique et périnatalité"
+    titre: "Obstétrique et périnatalité"
+    description: "Obstétrique et périnatalité"
     version: "2024.01"
     dateDernierePublication: "2024-01-03"
     standard: [CDA]
@@ -556,8 +556,8 @@ ajouts:
     categorie: [OBP]
     domaine: []
   OPH-BRE:
-    titre: "OPH-BRE - Ophtalmologie - Bilan de réfraction"
-    description: "OPH-BRE - Ophtalmologie - Bilan de réfraction"
+    titre: "Ophtalmologie - Bilan de réfraction"
+    description: "Ophtalmologie - Bilan de réfraction"
     version: "2022.02"
     dateDernierePublication: "2022-12-21"
     standard: [CDA]
@@ -571,8 +571,8 @@ ajouts:
     categorie: [OPH]
     domaine: [EyeCare]
   OPH-CR-RTN:
-    titre: "OPH-CR-RTN - Compte-rendu de rétinographie"
-    description: "OPH-CR-RTN - Compte-rendu de rétinographie"
+    titre: "Compte-rendu de rétinographie"
+    description: "Compte-rendu de rétinographie"
     version: "2022.01"
     dateDernierePublication: "2022-12-06"
     standard: [CDA]
@@ -586,8 +586,8 @@ ajouts:
     categorie: [OPH]
     domaine: [EyeCare]
   SDM-MR:
-    titre: "SDM-MR - Set de données - maladies rares"
-    description: "SDM-MR - Set de données - maladies rares"
+    titre: "Set de données - maladies rares"
+    description: "Set de données - maladies rares"
     version: "2025.01"
     dateDernierePublication: "2025-12-10"
     standard: [CDA]
@@ -601,8 +601,8 @@ ajouts:
     categorie: []
     domaine: []
   TLM:
-    titre: "TLM - Télémédecine"
-    description: "TLM - Télémédecine"
+    titre: "Télémédecine"
+    description: "Télémédecine"
     version: "2026.01"
     dateDernierePublication: "2026-05-05"
     standard: [CDA]
@@ -616,8 +616,8 @@ ajouts:
     categorie: [TLM]
     domaine: []
   VAC:
-    titre: "VAC - Vaccination"
-    description: "VAC - Vaccination"
+    titre: "Vaccination"
+    description: "Vaccination"
     version: "2023.01"
     dateDernierePublication: "2026-03-02"
     standard: [CDA]
