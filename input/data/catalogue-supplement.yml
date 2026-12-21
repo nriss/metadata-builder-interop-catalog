@@ -12,6 +12,14 @@
 # Pour un tag CI-SIS : volets listés dans l'espace de publication du CI-SIS (mesures, annuaire, SAS, TDDUI, GAP,
 # téléradiologie, transmission CDA en HL7v2, PDSm, TDMI) et Document Core (futur socle documentaire).
 
+# Flux package-feed.xml interrogés pour construire le catalogue (une entrée par flux).
+flux:
+  - https://interop.esante.gouv.fr/package-feed.xml
+  - https://interop.esante.gouv.fr/ig/package-feed.xml
+  - https://interop.esante.gouv.fr/ig/fhir/package-feed.xml
+  - https://interop.esante.gouv.fr/ig/cda/package-feed.xml
+  - https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml
+
 # Porteur par défaut, appliqué à toutes les spécifications (y compris les ajouts) : ANS est mainteneur, auteur
 # et point de contact. Les rôles (porteur.type) ne figurent dans aucun flux. Le contact éventuellement lu dans
 # l'ImplementationGuide de l'IG est conservé ; un porteur ou des rôles saisis explicitement ci-dessous priment.

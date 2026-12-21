@@ -11,6 +11,7 @@ Règles :
   et par son package-list.json (uniquement pour le ci-build, absent de l'ImplementationGuide, et le dépôt déduit) ;
 - les champs encore absents sont omis du JSON (pas de null ni de tableau vide, comme l'exige le JSON FHIR) ;
 - la section `ajouts` du supplément ajoute des spécifications sans flux (contrôle des champs obligatoires) ;
+- les URL des package-feed.xml sont listées dans la section `flux` du supplément (input/data/catalogue-supplement.yml) ;
 - le fichier de supplément (input/data/catalogue-supplement.yml) complète ou remplace les valeurs automatiques ;
 - dépendance unique : PyYAML (pip install pyyaml), pour lire le supplément.
 
@@ -25,13 +26,6 @@ import os
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
-FEEDS = [
-    "https://interop.esante.gouv.fr/package-feed.xml",
-    "https://interop.esante.gouv.fr/ig/package-feed.xml",
-    "https://interop.esante.gouv.fr/ig/fhir/package-feed.xml",
-    "https://interop.esante.gouv.fr/ig/cda/package-feed.xml",
-    "https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml",
-]
 RESOURCE_TYPE = (
     "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/"
     "StructureDefinition/specification-metadata-list"
@@ -217,14 +211,32 @@ def is_empty(value):
     return value is None or value == [] or value == ""
 
 
+def load_yaml_strict(path):
+    """Lit le YAML en refusant les clés dupliquées (yaml.safe_load garde silencieusement la dernière)."""
+    import yaml  # PyYAML : importé ici pour que le reste du script n'en dépende pas
+
+    class StrictLoader(yaml.SafeLoader):
+        pass
+
+    def construct_mapping(loader, node, deep=False):
+        seen = set()
+        for key_node, _ in node.value:
+            key = loader.construct_object(key_node, deep=deep)
+            if key in seen:
+                sys.exit(f"ERREUR: clé dupliquée « {key} » dans {path} (ligne {key_node.start_mark.line + 1})")
+            seen.add(key)
+        return yaml.SafeLoader.construct_mapping(loader, node, deep)
+
+    StrictLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, construct_mapping)
+    with open(path, encoding="utf-8") as f:
+        return yaml.load(f, Loader=StrictLoader) or {}
+
+
 def apply_supplement(catalog, path):
     """Fusionne le supplément : une valeur non vide du supplément remplace la valeur automatique.
 
     `liens` est fusionné clé par clé. Les entrées vides ne modifient rien."""
-    import yaml  # PyYAML : importé ici pour que le reste du script n'en dépende pas
-
-    with open(path, encoding="utf-8") as f:
-        content = yaml.safe_load(f) or {}
+    content = load_yaml_strict(path)
     supplement = content.get("specifications") or {}
     ajouts = content.get("ajouts") or {}
     by_id = {s["identifiant"]: s for s in catalog["specifications"]}
@@ -276,7 +288,7 @@ def apply_ajouts(catalog, by_id, ajouts):
     for ident, extra in ajouts.items():
         extra = extra or {}
         if ident in by_id:
-            print(f"AVERTISSEMENT: ajout ignoré, identifiant déjà présent : {ident}", file=sys.stderr)
+            errors.append(f"ajout {ident} : identifiant déjà présent (flux ou autre ajout)")
             continue
         missing = [f for f in REQUIRED_AJOUT_FIELDS if is_empty(extra.get(f))]
         if is_empty((extra.get("liens") or {}).get("specification")):
@@ -304,6 +316,18 @@ def apply_ajouts(catalog, by_id, ajouts):
     print(f"Ajouts manuels : {len(ajouts)} entrées", file=sys.stderr)
 
 
+def check_unique_ids(catalog):
+    """Arrête la génération si un identifiant apparaît plusieurs fois dans le catalogue."""
+    seen, dups = set(), []
+    for sp in catalog["specifications"]:
+        ident = sp["identifiant"]
+        if ident in seen and ident not in dups:
+            dups.append(ident)
+        seen.add(ident)
+    if dups:
+        sys.exit("ERREUR: identifiant(s) en double dans le catalogue : " + ", ".join(dups))
+
+
 def prune(value):
     """Supprime récursivement les null, listes et objets vides : en JSON FHIR, une valeur absente est omise."""
     if isinstance(value, dict):
@@ -320,8 +344,13 @@ def main():
     ap.add_argument("-s", "--supplement", default=DEFAULT_SUPPLEMENT,
                     help="fichier de supplément YAML (ignoré s'il n'existe pas)")
     args = ap.parse_args()
+    if not os.path.exists(args.supplement):
+        sys.exit(f"ERREUR: fichier de supplément introuvable ({args.supplement}) : il contient la liste des flux")
+    feeds = load_yaml_strict(args.supplement).get("flux") or []
+    if not feeds:
+        sys.exit(f"ERREUR: section `flux` absente ou vide dans {args.supplement}")
     items = []
-    for url in FEEDS:
+    for url in feeds:
         found = list(parse_feed(url, fetch(url)))
         print(f"{url}: {len(found)} entrées", file=sys.stderr)
         items.extend(found)
@@ -330,6 +359,7 @@ def main():
         apply_supplement(catalog, args.supplement)
     else:
         print(f"Pas de supplément ({args.supplement})", file=sys.stderr)
+    check_unique_ids(catalog)
     catalog["specifications"].sort(key=lambda sp: sp["identifiant"])
     catalog = prune(catalog)  # JSON FHIR : pas de null ni de tableau vide
     with open(args.output, "w", encoding="utf-8") as f:
