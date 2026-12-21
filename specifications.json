@@ -243,8 +243,8 @@
       ],
       "porteur": [
         {
-          "name": "ANS",
-          "contact": "monserviceclient.annuaire@esante.gouv.fr",
+          "name": "InteropSanté",
+          "contact": "http://interopsante.org/",
           "type": [
             "Mainteneur",
             "Auteur",
@@ -1862,6 +1862,36 @@
       "porteur": [
         {
           "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Guide d'implémentation FR Core",
+      "description": "Guide d'implémentation FR Core définissant la structuration générique de FHIR en France. Socle de référence à utiliser systématiquement dans tout projet FHIR français.",
+      "dateDernierePublication": "2026-03-25",
+      "identifiant": "hl7.fhir.fr.core",
+      "version": "2.2.0",
+      "liens": {
+        "historique": "https://hl7.fr/ig/fhir/core/history.html",
+        "ciBuild": "https://interop-sante.github.io/hl7.fhir.fr.core/main/ig",
+        "source": "https://github.com/Interop-Sante/hl7.fhir.fr.core",
+        "specification": "https://hl7.fr/ig/fhir/core/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "InteropSanté",
+          "contact": "fhir@interopsante.org",
           "type": [
             "Mainteneur",
             "Auteur",
