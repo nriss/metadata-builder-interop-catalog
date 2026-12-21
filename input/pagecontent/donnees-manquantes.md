@@ -8,9 +8,11 @@ Cette page recense, pour chaque élément du modèle logique [`SpecificationMeta
 
 Le fichier généré, `specifications.json`, est publié par le workflow [Génération du catalogue](https://github.com/nriss/metadata-builder-interop-catalog/actions/workflows/generate-catalog.yml) sur la branche [`catalog-data`](https://github.com/nriss/metadata-builder-interop-catalog/tree/catalog-data). Les éléments absents des flux y sont laissés vides : `null` pour une valeur, `[]` pour une liste.
 
-#### Ce que contient un item de `package-feed.xml`
+#### Ce que contiennent les sources
 
-Chaque `<item>` fournit uniquement : `title` (`<identifiant du package>#<version>`), `description`, `link` (vers `package.tgz`), `dc:creator`, `pubDate`, `fhir:version`, `fhir:kind` et `fhir:details`. Les flux listent **toutes les versions** de chaque package ; le script ne retient que la dernière version stable (à défaut, la dernière pré-version : ballot, snapshot...).
+Chaque IG publie en plus un `package-list.json` (à côté de ses versions, ex. [mss](https://interop.esante.gouv.fr/ig/fhir/mss/package-list.json)) que le script lit pour compléter le catalogue : `title`, `introduction`, entrée `current` (ci-build), `changes`, `package-id`. Son champ `category` (« Clinical Documents », « Care Planning »…) est la catégorie du registre HL7 : il ne correspond ni aux codes de `categorie` ni à ceux de `domaine` et n'est **pas repris**.
+
+Chaque `<item>` du flux fournit uniquement : `title` (`<identifiant du package>#<version>`), `description`, `link` (vers `package.tgz`), `dc:creator`, `pubDate`, `fhir:version`, `fhir:kind` et `fhir:details`. Les flux listent **toutes les versions** de chaque package ; le script ne retient que la dernière version stable (à défaut, la dernière pré-version : ballot, snapshot...).
 
 #### Correspondance et manques, élément par élément
 
@@ -19,16 +21,16 @@ Chaque `<item>` fournit uniquement : `title` (`<identifiant du package>#<version
 | `identifiant` | 1..1 | Renseigné | Partie du `title` avant `#` | |
 | `version` | 1..1 | Renseigné | Partie du `title` après `#` | |
 | `dateDernierePublication` | 1..1 | Renseigné | `pubDate` de l'item retenu, au format AAAA-MM-JJ | |
-| `description` | 1..1 | Renseigné, à vérifier | `description` de l'item retenu, **telle quelle**. C'est le texte de la version publiée (ex. « Publication 3.2.0 du guide d'implémentation… » ou « Version ballot pour mise en concertation… »), pas une présentation stable de la spécification | Descriptions rédigées, courtes et valables d'une version à l'autre |
+| `description` | 1..1 | Renseigné, à vérifier | `introduction` du `package-list.json` de l'IG, à défaut `description` de l'item du flux (texte de la version publiée, ex. « Publication 3.2.0 du guide… »). Certaines `introduction` reprennent simplement le titre (ex. Annuaire) | Descriptions rédigées, courtes et valables d'une version à l'autre |
 | `liens.specification` | 1..1 | Renseigné | `link` sans `/<version>/package.tgz`, soit l'URL de la dernière version sans numéro de version | |
 | `standard` | 0..* | Partiel | Déduit du préfixe de l'identifiant : `ans.fhir.fr.` → FHIR, `ans.cda.fr.` → CDA, `ans.hl7v2.fr.` → HL7v2 | Les identifiants `ans.fr.*` (modèles métier, terminologies, documentation, doctrine, NOS, MOS, PDLGC, sécurisation du transport) ne permettent pas de déduire le standard |
 | `porteur[].name` | 1..* | Partiel | `dc:creator` (aujourd'hui « ANS » pour tous les items) | Vérifier le porteur réel de chaque spécification (InteropSanté, HL7 Europe, etc.) |
 | `porteur[].type` | 1..* | **Manquant** | Aucune information dans les flux | Rôle(s) : mainteneur, auteur, point de contact |
 | `porteur[].contact` | 0..1 | **Manquant** | Aucune information dans les flux | E-mail ou page de contact |
-| `titre` | 1..1 | **Manquant** | Le `title` d'un item ne contient que l'identifiant du package, pas le titre lisible | Titre de chaque spécification (ex. « Service d'accès aux soins »). Il figure dans le `package.json` de l'archive `package.tgz` : piste pour automatiser |
-| `liens.historique` | 0..1 | **Manquant** | Aucune information dans les flux | Page `change-log.html` de l'IG ou page du volet sur esante.gouv.fr |
-| `liens.ciBuild` | 0..1 | **Manquant** | Aucune information dans les flux | URL de la version ci-build. Le `publication-request.json` de chaque IG la porte (`ci-build`) |
-| `liens.source` | 0..1 | **Manquant** | Aucune information dans les flux | URL du dépôt GitHub de la spécification |
+| `titre` | 1..1 | Renseigné | `title` du `package-list.json` | |
+| `liens.historique` | 0..1 | Partiel | `<path>/<changes>` de l'entrée de la version retenue dans le `package-list.json`. Absent quand l'entrée n'a pas de `changes` (12 IGs sur 32 au 21/12/2026, ex. `sas`, `eclaire`, `nos`) | Page `change-log.html` de l'IG ou page du volet sur esante.gouv.fr |
+| `liens.ciBuild` | 0..1 | Renseigné | `path` de l'entrée `current` (ci-build) du `package-list.json` | |
+| `liens.source` | 0..1 | Renseigné, à vérifier | **Déduit** de l'URL du ci-build `https://<org>.github.io/<repo>/…` → `https://github.com/<org>/<repo>`. Faux si l'IG est un sous-dossier d'un dépôt (ex. `sas` : dépôt `IG-fhir`) | Confirmer l'URL du dépôt de chaque spécification |
 | `tag` | 0..* | **Manquant** | Aucune information dans les flux | Rattachement à un ensemble de référence (ex. CI-SIS) |
 | `categorie` | 0..* | **Manquant** | Aucune information dans les flux | Catégories métier (Biologie, Imagerie, Vaccination, etc.) |
 | `domaine` | 0..* | **Manquant** | Aucune information dans les flux | Domaines HL7 ou IHE |

@@ -16,7 +16,7 @@ Un script qui interroge les flux `package-feed.xml` et en extrait **l'ensemble d
 * [https://interop.esante.gouv.fr/ig/cda/package-feed.xml](https://interop.esante.gouv.fr/ig/cda/package-feed.xml)
 * [https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml](https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml)
 
-Pour chaque spécification, le script alimente les éléments du modèle logique `SpecificationMetadata` qui peuvent l'être depuis les flux (titre, description, identifiant, version, date de dernière publication, liens, etc.), puis fusionne le résultat avec le fichier annexe ci-dessous. Il produit un fichier JSON unique conforme à `SpecificationMetadataList`.
+Pour chaque spécification, il lit aussi le `package-list.json` de l'IG (par exemple [celui de MSSanté](https://interop.esante.gouv.fr/ig/fhir/mss/package-list.json)) pour le titre, l'introduction, le ci-build et la page de changements. Le script alimente les éléments du modèle logique `SpecificationMetadata` qui peuvent l'être depuis les flux (titre, description, identifiant, version, date de dernière publication, liens, etc.), puis fusionne le résultat avec le fichier annexe ci-dessous. Il produit un fichier JSON unique conforme à `SpecificationMetadataList`.
 
 #### 2. Un fichier annexe des informations manquantes
 
