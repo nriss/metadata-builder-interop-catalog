@@ -7,7 +7,8 @@ Règles :
 - une entrée par package (identifiant) présent dans au moins un flux ;
 - la version retenue est la plus haute version stable (semver, sans suffixe de pré-release) ;
   s'il n'existe que des pré-versions (ballot, ci-build...), la plus haute pré-version est retenue ;
-- chaque IG est complété par son package-list.json (titre, introduction, ci-build, dépôt déduit) ;
+- chaque IG est complété par sa ressource ImplementationGuide-<id>.json (titre, description, contact)
+  et par son package-list.json (uniquement pour le ci-build, absent de l'ImplementationGuide, et le dépôt déduit) ;
 - les champs encore absents sont laissés vides (null pour une valeur, [] pour une liste) ;
 - le fichier de supplément (input/data/catalogue-supplement.yml) complète ou remplace les valeurs automatiques ;
 - dépendance unique : PyYAML (pip install pyyaml), pour lire le supplément.
@@ -107,24 +108,56 @@ def github_repo_url(ci_build):
     return f"https://github.com/{m.group(1)}/{m.group(2)}" if m else None
 
 
-def enrich(spec, plist):
-    """Complète une spécification avec les informations du package-list.json de l'IG."""
-    pkg, version = spec["identifiant"], spec["version"]
-    if plist.get("package-id") not in (None, pkg):
-        print(f"AVERTISSEMENT: package-id {plist.get('package-id')} différent de {pkg}", file=sys.stderr)
-    entries = plist.get("list", [])
-    entry = next((e for e in entries if e.get("version") == version), None)
-    ci = next((e for e in entries if e.get("version") == "current"), None)
-    current = next((e for e in entries if e.get("current")), None)
-    if current and current.get("version") != version:
-        print(f"AVERTISSEMENT: {pkg} : version courante du package-list ({current.get('version')}) "
-              f"différente de la version retenue ({version})", file=sys.stderr)
-    if plist.get("title"):
-        spec["titre"] = plist["title"].strip()
-    if plist.get("introduction"):
-        spec["description"] = plist["introduction"].strip()
-    if not spec["dateDernierePublication"] and entry and entry.get("date"):
-        spec["dateDernierePublication"] = entry["date"]
+def fetch_implementation_guide(spec):
+    """Télécharge ImplementationGuide-<id>.json de la version retenue.
+
+    Essaie d'abord la racine de l'IG (version courante), puis le dossier de la version
+    (utile pour les IGs qui n'ont encore qu'une pré-version, ex. ballot)."""
+    name = f"ImplementationGuide-{spec['identifiant']}.json"
+    base = spec["liens"]["specification"]
+    errors = []
+    for url in (base + name, f"{base}{spec['version']}/{name}"):
+        try:
+            ig = json.loads(fetch(url))
+        except Exception as e:  # HTTP 404, réseau, JSON invalide
+            errors.append(f"{url} : {e}")
+            continue
+        if ig.get("version") != spec["version"]:
+            errors.append(f"{url} : version {ig.get('version')} différente de {spec['version']}")
+            continue
+        return ig
+    print(f"AVERTISSEMENT: ImplementationGuide introuvable pour {spec['identifiant']} ({'; '.join(errors)})",
+          file=sys.stderr)
+    return None
+
+
+def contact_of(ig):
+    """Meilleur contact de l'IG : e-mail si présent, sinon premier lien (ex. https://esante.gouv.fr)."""
+    values = [t.get("value", "").strip() for c in ig.get("contact", []) for t in c.get("telecom", [])]
+    values = [v for v in values if v]
+    return next((v for v in values if "@" in v), values[0] if values else None)
+
+
+def enrich_from_ig(spec, ig):
+    """Complète une spécification avec la ressource ImplementationGuide publiée."""
+    if ig.get("title"):
+        spec["titre"] = ig["title"].strip()
+    if ig.get("description"):
+        spec["description"] = ig["description"].strip()
+    if not spec["dateDernierePublication"] and ig.get("date"):
+        spec["dateDernierePublication"] = ig["date"][:10]
+    contact = contact_of(ig)
+    if contact:
+        if not spec["porteur"]:
+            name = next((c.get("name") for c in ig.get("contact", []) if c.get("name")), ig.get("publisher"))
+            spec["porteur"] = [{"name": name, "contact": None, "type": []}]
+        for porteur in spec["porteur"]:
+            porteur["contact"] = contact
+
+
+def enrich_ci_build(spec, plist):
+    """Le ci-build n'est pas dans l'ImplementationGuide : on le lit dans le package-list.json."""
+    ci = next((e for e in plist.get("list", []) if e.get("version") == "current"), None)
     if ci and ci.get("path"):
         spec["liens"]["ciBuild"] = clean_url(ci["path"])
         spec["liens"]["source"] = github_repo_url(spec["liens"]["ciBuild"])
@@ -165,9 +198,12 @@ def build(items):
         })
     for spec in specs:
         if spec["liens"]["specification"]:
+            ig = fetch_implementation_guide(spec)
+            if ig:
+                enrich_from_ig(spec, ig)
             plist = fetch_package_list(spec["liens"]["specification"])
             if plist:
-                enrich(spec, plist)
+                enrich_ci_build(spec, plist)
     return {"resourceType": RESOURCE_TYPE, "specifications": specs}
 
 
