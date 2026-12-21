@@ -10,7 +10,7 @@ Le fichier généré, `specifications.json`, est publié par le workflow [Géné
 
 #### Ce que contiennent les sources
 
-Chaque IG publie en plus un `package-list.json` (à côté de ses versions, ex. [mss](https://interop.esante.gouv.fr/ig/fhir/mss/package-list.json)) que le script lit pour compléter le catalogue : `title`, `introduction`, entrée `current` (ci-build), `changes`, `package-id`. Son champ `category` (« Clinical Documents », « Care Planning »…) est la catégorie du registre HL7 : il ne correspond ni aux codes de `categorie` ni à ceux de `domaine` et n'est **pas repris**.
+Chaque IG publie en plus un `package-list.json` (à côté de ses versions, ex. [mss](https://interop.esante.gouv.fr/ig/fhir/mss/package-list.json)) que le script lit pour compléter le catalogue : `title`, `introduction`, entrée `current` (ci-build), `package-id`. Son champ `category` (« Clinical Documents », « Care Planning »…) est la catégorie du registre HL7 : il ne correspond ni aux codes de `categorie` ni à ceux de `domaine` et n'est **pas repris**.
 
 Chaque `<item>` du flux fournit uniquement : `title` (`<identifiant du package>#<version>`), `description`, `link` (vers `package.tgz`), `dc:creator`, `pubDate`, `fhir:version`, `fhir:kind` et `fhir:details`. Les flux listent **toutes les versions** de chaque package ; le script ne retient que la dernière version stable (à défaut, la dernière pré-version : ballot, snapshot...).
 
@@ -28,7 +28,7 @@ Chaque `<item>` du flux fournit uniquement : `title` (`<identifiant du package>#
 | `porteur[].type` | 1..* | **Manquant** | Aucune information dans les flux | Rôle(s) : mainteneur, auteur, point de contact |
 | `porteur[].contact` | 0..1 | **Manquant** | Aucune information dans les flux | E-mail ou page de contact |
 | `titre` | 1..1 | Renseigné | `title` du `package-list.json` | |
-| `liens.historique` | 0..1 | Partiel | `<path>/<changes>` de l'entrée de la version retenue dans le `package-list.json`. Absent quand l'entrée n'a pas de `changes` (12 IGs sur 32 au 21/12/2026, ex. `sas`, `eclaire`, `nos`) | Page `change-log.html` de l'IG ou page du volet sur esante.gouv.fr |
+| `liens.historique` | 0..1 | Renseigné | `<liens.specification>history.html` : page d'historique standard de tout IG publié (ex. [mss](https://interop.esante.gouv.fr/ig/fhir/mss/history.html)) ; les 32 URLs répondaient en HTTP 200 au 21/12/2026 | |
 | `liens.ciBuild` | 0..1 | Renseigné | `path` de l'entrée `current` (ci-build) du `package-list.json` | |
 | `liens.source` | 0..1 | Renseigné, à vérifier | **Déduit** de l'URL du ci-build `https://<org>.github.io/<repo>/…` → `https://github.com/<org>/<repo>`. Faux si l'IG est un sous-dossier d'un dépôt (ex. `sas` : dépôt `IG-fhir`) | Confirmer l'URL du dépôt de chaque spécification |
 | `tag` | 0..* | **Manquant** | Aucune information dans les flux | Rattachement à un ensemble de référence (ex. CI-SIS) |
