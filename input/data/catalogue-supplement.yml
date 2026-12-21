@@ -149,6 +149,7 @@ specifications:
     tag: []
     categorie: [REF]
     domaine: []
+    masque: true                          # NOS (Nomenclatures des objets de santé) : obsolète
   ans.fr.pdlgc:
     tag: []
     categorie: [PROJ]
