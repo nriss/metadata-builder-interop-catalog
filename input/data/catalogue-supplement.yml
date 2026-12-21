@@ -286,8 +286,8 @@ ajouts:
     categorie: [BIO]
     domaine: [PathologyLaboratoryMedicine]
   CANCER-CR-GM:
-    titre: "CANCER-CR-GM - Compte-rendu de génétique moléculaire"
-    description: "CANCER-CR-GM - Compte-rendu de génétique moléculaire"
+    titre: "Compte-rendu de génétique moléculaire"
+    description: "Compte-rendu de génétique moléculaire"
     version: "2022.01"
     dateDernierePublication: "2022-12-06"
     standard: [CDA]
