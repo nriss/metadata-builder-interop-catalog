@@ -3,7 +3,7 @@
   "specifications": [
     {
       "titre": "FR Document Core (CDA)",
-      "description": "Ce guide définit les spécifications CDA des documents dématérialisés produits en France dans le domaine sanitaire et le domaine médico-social (en-tête, structure générale et corps des documents).",
+      "description": "Volet CDA du guide d'implémentation Document Core.",
       "dateDernierePublication": "2026-11-17",
       "identifiant": "ans.cda.fr.document-core",
       "version": "0.1.0-ballot",
@@ -26,14 +26,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Guide d'implémentation pour le contenu CDA du transfert donnees dui",
-      "description": "Définition des spécifications de l'API FHIR et du contenu CDA pour transporter les données des logiciels DUI des Services de soins infirmiers à domicile (SSIAD) destinés aux personnages âgées et aux personnes handicapées, à un SI tiers.",
+      "titre": "Médicosocial - Transfert de données DUI CDA",
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu CDA et le transport des données DUI d'un logiciel DUI (SSIAD) vers un SI tiers.",
       "dateDernierePublication": "2025-08-01",
       "identifiant": "ans.cda.fr.tddui",
       "version": "1.0.1",
@@ -56,14 +56,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Guide d'implémentation FHIR - Annuaire de santé",
-      "description": "Guide d'implémentation FHIR - Annuaire de santé",
+      "titre": "Annuaire Santé",
+      "description": "Ressources de conformité basées sur le modèle d'exposition de l'Annuaire Santé.",
       "dateDernierePublication": "2025-04-14",
       "identifiant": "ans.fhir.fr.annuaire",
       "version": "1.1.0",
@@ -88,14 +88,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "monserviceclient.annuaire@esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Guide d'implémentation cahier de liaison",
-      "description": "Guide d'implémentation cahier de liaison",
+      "titre": "Cahier De Liaison",
+      "description": "Publication 3.0.1 du guide d'implémentation cahier de liaison",
       "dateDernierePublication": "2026-07-21",
       "identifiant": "ans.fhir.fr.cdl",
       "version": "3.0.1",
@@ -114,14 +114,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Cercle De Soins",
-      "description": "Le cercle de soins permet d’identifier l’ensemble des intervenants (personnes, professionnels et structures) participant à la prise en charge et aux actions de coordination du parcours de santé de la personne. Le cercle de soins d’une personne peut être échangé pour répondre aux besoins des domaines sanitaire, médico-administratif, médico-social et social.",
+      "description": "Publication 2.0.1 du guide d'implémentation cercle de soins",
       "dateDernierePublication": "2025-11-17",
       "identifiant": "ans.fhir.fr.cds",
       "version": "2.0.1",
@@ -140,14 +140,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "FR Document Core (FHIR)",
-      "description": "Ce guide définit les spécifications FHIR des documents dématérialisés produits en France dans le domaine sanitaire et le domaine médico-social (en-tête, structure générale et corps des documents).",
+      "description": "Volet FHIR du guide d'implémentation Document Core.",
       "dateDernierePublication": "2026-11-17",
       "identifiant": "ans.fhir.fr.document-core",
       "version": "0.1.0-ballot",
@@ -170,14 +170,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Implementation Guide FHIR pour le projet ECLAIRE, base de données qui recense les essais cliniques en France",
-      "description": "Implementation Guide FHIR pour le projet ECLAIRE, base de données qui recense les essais cliniques en France",
+      "titre": "Essais CLiniques Accessibles Interconnectés pour la Recherche ouverts à l'Ecosystème",
+      "description": "Implementation Guide pour définir l'API FHIR pour ECLAIRE (Essais CLiniques Accessibles Interconnectés pour la Recherche ouverts à l'Ecosystème)",
       "dateDernierePublication": "2024-02-26",
       "identifiant": "ans.fhir.fr.eclaire",
       "version": "0.3.0",
@@ -200,14 +200,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Guide d'implémentation de la ePrescription",
-      "description": "Ce guide définit les spécifications FHIR pour les échanges liés à la prescription électronique de médicaments en France, de la HAS et des standards européens (IHE MPD, eHN).",
+      "description": "Première publication en concertation publique de ce guide d'implémentation sur la prescription électronique de médicaments",
       "dateDernierePublication": "2026-05-11",
       "identifiant": "ans.fhir.fr.eprescription",
       "version": "1.1.0-ballot",
@@ -228,14 +228,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "monserviceclient.annuaire@esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Guide d'implémentation FHIR - Gestion d'Agendas Partagés",
-      "description": "Guide d'implémentation FHIR - Gestion d'Agendas Partagés",
+      "titre": "Gestion d'Agendas Partagés (GAP)",
+      "description": "Première version de la documentation du volet CI-SIS Gestion d'Agendas Partagés au format IG.",
       "dateDernierePublication": "2024-04-29",
       "identifiant": "ans.fhir.fr.gap",
       "version": "3.0.0",
@@ -258,14 +258,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Guide d'implémentation FHIR - Mesures de santé",
-      "description": "Guide d'implémentation FHIR - Mesures de santé",
+      "description": "Publication 3.2.0 du guide d'implémentation Mesures de Santé",
       "dateDernierePublication": "2026-02-18",
       "identifiant": "ans.fhir.fr.mesures",
       "version": "3.2.0",
@@ -286,14 +286,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "API Messagerie Sécurisée de Santé (MSSanté)",
-      "description": "Cet Implementation Guide décrit l'API FHIR pour la messagerie sécurisée de santé (MSSanté).",
+      "description": "Implementation Guide décrivant l'API FHIR pour la messagerie sécurisée de santé (MSSanté)",
       "dateDernierePublication": "2026-10-09",
       "identifiant": "ans.fhir.fr.mss",
       "version": "0.1.0",
@@ -314,14 +314,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Volet Traçabilité des notifications d'événements",
-      "description": "Ce guide décrit un mécanisme de notification d'évènements permettant d'informer automatiquement une personne lorsqu'un évènement survient au cours de sa prise en charge.",
+      "titre": "Notification d'Événements",
+      "description": "Ce guide décrit les mechanismes de notification d'évènements.",
       "dateDernierePublication": "2026-03-13",
       "identifiant": "ans.fhir.fr.nde",
       "version": "3.0.0",
@@ -342,14 +342,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Partage de Documents de Santé en mobilité (PDSm)",
-      "description": "Il s’agit d’un volet de la couche service spécifiant les modalités de partage de documents sans contraindre ces derniers. Les spécifications liées aux documents de santé constituent les volets de la couche métier du CI-SIS.",
+      "description": "Guide d`Implémentation FHIR de partage de documents de santé en mobilité.",
       "dateDernierePublication": "2026-01-15",
       "identifiant": "ans.fhir.fr.pdsm",
       "version": "3.1.1",
@@ -372,14 +372,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Répertoire national de l’Offre et des Ressources en santé et accompagnement médico-social",
-      "description": "Spécifications de l'API FHIR et ressources de conformité basées sur le modèle d'exposition 3.0 du ROR",
+      "description": "Ressources de conformité basées sur le modèle d'exposition 3.0.1 du ROR",
       "dateDernierePublication": "2026-04-29",
       "identifiant": "ans.fhir.fr.ror",
       "version": "0.7.0",
@@ -402,14 +402,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Référentiel Unique de l'Interopérabilité du Médicament",
-      "description": "Le Référentiel Unique de l'Interopérabilité du Médicament (RUIM) est un guide d'implémentation FHIR définissant les profils et ressources nécessaires à la standardisation des données médicament en France. Il spécifie la structure des CodeSystems de spécialités pharmaceutiques identifiées par leur code CIP-13, en alignement avec les travaux de l'ANS, de l'ANSM et des standards européens.",
+      "description": "Référentiel Unique de l'Interopérabilité du Médicament (RUIM) - Guide d'implémentation FHIR pour la standardisation des données médicament en France",
       "dateDernierePublication": "2026-03-30",
       "identifiant": "ans.fhir.fr.ruim",
       "version": "0.0.1",
@@ -430,14 +430,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Service d'Accès aux Soins",
-      "description": "Le guide d'implémentation SAS décrit les spécifications à mettre en oeuvre par les éditeurs réalisant des travaux d'interopérabilité avec la plateforme numérique du SAS",
+      "description": "Publication 1.2.0 du guide d'implémentation Service d'accès aux soins. Cette release ajoute la spécification de redescente des informations de RDV aux LRM",
       "dateDernierePublication": "2025-11-24",
       "identifiant": "ans.fhir.fr.sas",
       "version": "1.2.0",
@@ -460,14 +460,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Médicosocial - Suivi Décisions Orientation",
-      "description": "Spécification des échanges d’information entre le Système d’Information de Suivi des Orientations (SI-SdO) et le Système d’Information des Etablissements et Services Médico-Sociaux (SI-ESMS) suite à une notification de décision d’orientation prise par la Commission des Droits et de l’Autonomie des Personnes Handicapées (CDAPH).",
+      "description": "Ce document présente les spécifications techniques du volet « SI-ESMS » (ST SI-ESMS). Ces dernières spécifient les échanges d’information entre le Système d’Information de Suivi des Orientations (SI-SdO) et le Système d'Information des Etablissements et Services Médico-Sociaux (SI-ESMS) suite à une notification de décision d’orientation prise par la Commission des Droits et de l’Autonomie des Personnes Handicapées (CDAPH).",
       "dateDernierePublication": "2026-06-29",
       "identifiant": "ans.fhir.fr.sdo",
       "version": "4.0.7",
@@ -488,14 +488,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Médicosocial - Transfert de données DUI",
-      "description": "Documentation du Transfert de Données Dossier Usager Informatisé (TDDUI)",
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu et le transport des données DUI d'un logiciel DUI vers un autre logiciel DUI ou un SI tiers.",
       "dateDernierePublication": "2026-07-22",
       "identifiant": "ans.fhir.fr.tddui",
       "version": "2.4.0",
@@ -518,13 +518,13 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Volet Traçabilité des événements",
+      "titre": "ANS - Traçabilité des événements",
       "description": "Ce guide décrit les échanges de données de santé dans le domaine de la traçabilité des événements",
       "dateDernierePublication": "2026-03-13",
       "identifiant": "ans.fhir.fr.tde",
@@ -546,13 +546,13 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Volet Traçabilité des Dispositifs Médicaux Implantables",
+      "titre": "Traçabilité des Dispositifs Médicaux Implantables",
       "description": "Ce guide d’implémentation (IG) décrit les mécanismes d’interopérabilité permettant d’assurer la traçabilité des dispositifs médicaux implantables (DMI) au sein d’un établissement de santé.",
       "dateDernierePublication": "2026-03-05",
       "identifiant": "ans.fhir.fr.tdmi",
@@ -578,14 +578,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Guide d'implémentation de la télésurveillance",
-      "description": "Guide d'implémentation de la télésurveillance permettant la transmission de résultats de questionnaire",
+      "description": "Publication 0.1.0 du guide d'implémentation télésurveillance",
       "dateDernierePublication": "2024-10-10",
       "identifiant": "ans.fhir.fr.telesurveillance",
       "version": "0.1.0",
@@ -608,14 +608,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Doctrine et gouvernance du cadre d'interopérabilité des systèmes d'informations en santé (CI-SIS).",
-      "description": "Doctrine et gouvernance du cadre d'interopérabilité des systèmes d'informations en santé (CI-SIS).",
+      "titre": "Doctrine et gouvernance du cadre d'interopérabilité des systèmes d'informations en santé (CI-SIS)",
+      "description": "Version intégrant le traitement de retours de [concertation](https://participez.esante.gouv.fr/project/mise-a-jour-de-la-gouvernance-et-de-la-doctrine-du-ci-sis/presentation/presentation)",
       "dateDernierePublication": "2025-06-30",
       "identifiant": "ans.fr.doctrine",
       "version": "0.1.0",
@@ -636,14 +636,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "FR Document Core (Modèle métier)",
-      "description": "Ce guide définit le modèle logique métier des documents dématérialisés produits en France dans le domaine sanitaire et le domaine médico-social, ainsi que les correspondances entre ce modèle et les structures CDA et FHIR.",
+      "description": "Volet modèle métier du guide d'implémentation Document Core.",
       "dateDernierePublication": "2026-11-18",
       "identifiant": "ans.fr.document-core",
       "version": "0.1.0-ballot",
@@ -664,7 +664,7 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
@@ -688,14 +688,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
       "titre": "Modèle des Objets de Santé (MOS)",
-      "description": "Le Modèle des Objets de Santé (MOS) est le référentiel socle de l'interopérabilité en santé en France. Il décrit de manière homogène et neutre les concepts métiers partagés entre les systèmes d'information de santé : professionnels, structures, personnes prises en charge, dispositifs médicaux, etc.",
+      "description": "Le Modèle des Objets de Santé (MOS) est le référentiel socle de l'interopérabilité en santé en France. Il décrit de manière homogène et neutre vis-à-vis des technologies les concepts métiers partagés entre les systèmes d'information de santé : professionnels, structures, personnes prises en charge, dispositifs médicaux, etc.",
       "dateDernierePublication": "2026-04-20",
       "identifiant": "ans.fr.mos",
       "version": "0.1.0-ballot",
@@ -714,14 +714,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Guide d'implémentation des NOS",
-      "description": "Guide d'implémentation FHIR - NOS",
+      "titre": "Nomenclatures des objets de santé (NOS)",
+      "description": "Les nomenclatures des objets de Sante",
       "dateDernierePublication": "2025-02-11",
       "identifiant": "ans.fr.nos",
       "version": "1.5.0",
@@ -740,14 +740,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Portabilité des données des Logiciels de Gestion de Cabinet (LGC)",
-      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Portabilité des données LGC » (PDLGC). Ces dernières spécifient l'architecture d'une archive de Portabilité permettant l'export de données d'un LGC à un autre.",
+      "titre": "Portabilité des Données LGC",
+      "description": "Architecture d'archive de portabilité des données LGC",
       "dateDernierePublication": "2026-12-18",
       "identifiant": "ans.fr.pdlgc",
       "version": "0.1.0",
@@ -766,14 +766,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Sécurisation de la couche transport API REST",
-      "description": "Volet transport du CI-SIS qui décrit les modalités de sécurisation des APIs REST et des APIs ProSantéConnectées",
+      "titre": "Sécurisation de la couche transport API REST Pro Santé Connectée",
+      "description": "Prise en compte des demandes de changements sur les flux OAUTH2 : ajout de l'attribut cnf dans l'acces token API (certificate binding),suppression de l'attribut nonce dans l'access token API, correction sur la valeur de l'attribut subject_token_type dans la requête OAUTH2 token exchange, ajout d'une précision sur la valeur de l'attribut aud dans l'access token API, suppression du paramètre Authorization Basic de la requête OAUTH2 token exchange",
       "dateDernierePublication": "2023-12-05",
       "identifiant": "ans.fr.securisation-transport",
       "version": "1.2.0",
@@ -794,14 +794,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "Guide d'implémentation des terminologies de Santé",
-      "description": "Version avril 2025",
+      "titre": "Terminologies  de Santé",
+      "description": "Les nomenclatures des objets de Santé sont mises à disposition du secteur santé-social par l’agence du numérique en santé",
       "dateDernierePublication": "2026-11-02",
       "identifiant": "ans.fr.terminologies",
       "version": "1.15.0",
@@ -820,7 +820,7 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
@@ -852,14 +852,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "[CI-SIS]Volet transmission au LPS d'un document CDA provenant d'un courriel MSSanté",
-      "description": "Ce volet du CI-SIS décrit la possibilité pour un logiciel métier d'une organisation de déléguer à un acteur tiers, la plateforme d'intermédiation (PFI), la capacité de traiter un courriel entrant provenant d'une BAL MSSanté et de générer à partir de ce courriel une demande d'intégration ou de remplacement ou de suppression d'un document clinique en direction de l'application métier consommatrice. Ce volet est à considérer par le lecteur en association avec un autre volet du CI_SIS, le volet « Transmission de document(s) CDA en HL7v2 » de façon à avoir une vision de bout en bout des échanges au travers de la MSSanté (du CREATEUR de la demande de traitement sur un document vers le CONSOMMATEUR final de cette demande).",
+      "titre": "Volet Transmission au LPS de documents CDA provenant d'un courriel MSSanté",
+      "description": "Nouvelle version mineure du volet transmission au LPS d'un document CDA provenant d'un courriel MSSanté.",
       "dateDernierePublication": "2025-03-04",
       "identifiant": "ans.hl7v2.fr.trans-cda-mss",
       "version": "1.1.2",
@@ -880,14 +880,14 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
     },
     {
-      "titre": "[CI-SIS]Volet de transmission d'un document CDA-R2 en HL7v2",
-      "description": "Ce document est une spécification d'une transaction de demande de transmission/remplacement/suppression de document(s) clinique(s) en intra-organisation entre un système créateur de documents et une PFI (plateforme d'intermédiation), dans l'objectif de partager et/ou d'échanger ces documents avec les acteurs externes à l'établissement pour : \n Publication de document(s) clinique(s) du patient au DMP (Dossier Médical Partagé),\n Envoi de document(s) clinique(s) du patient à différents destinataires externes à l'établissement au moyen de la MSSanté (Messagerie Sécurisée de Santé)",
+      "titre": "Volet de transmission d'un document CDA-R2 en HL7v2",
+      "description": "Nouvelle version mineure du volet transmission d'un document CDA-R2 en HL7v2.",
       "dateDernierePublication": "2025-03-04",
       "identifiant": "ans.hl7v2.fr.trans-cda-r2",
       "version": "2.1.2",
@@ -908,7 +908,7 @@
       "porteur": [
         {
           "name": "ANS",
-          "contact": null,
+          "contact": "https://esante.gouv.fr",
           "type": []
         }
       ]
