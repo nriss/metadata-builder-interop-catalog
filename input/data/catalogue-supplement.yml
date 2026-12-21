@@ -1,0 +1,151 @@
+# Fichier de supplément du catalogue : informations absentes des package-feed.xml et des package-list.json.
+# Clé = identifiant de package (champ `identifiant` de SpecificationMetadata), valeur = éléments à ajouter.
+#
+# Codes autorisés (voir l'IG https://nriss.github.io/metadata-interop-catalog/main/ig/) :
+#   tag       : CI-SIS
+#   categorie : ANEST, AVC, BIO, CANCER, CARD, CSE, DISP, HOP, IMG, MS, OBP, OPH, PROJ, REF, REMB, TLM, VAC
+#   domaine   : ITInfrastructure, PatientCareCoordination, PathologyLaboratoryMedicine, Pharmacy, Radiology,
+#               EyeCare, QualityResearchPublicHealth, Devices, ArdenSyntax
+#
+# Règle retenue : une valeur n'est renseignée que lorsqu'elle est vraisemblable ; sinon la liste reste vide.
+# Les valeurs ci-dessous sont une première proposition à faire valider par les porteurs de chaque spécification.
+# Pour un tag CI-SIS : volets listés dans l'espace de publication du CI-SIS (mesures, annuaire, SAS, TDDUI, GAP,
+# téléradiologie, transmission CDA en HL7v2, PDSm, TDMI) et Document Core (futur socle documentaire).
+
+specifications:
+
+  # --- CDA ---
+  ans.cda.fr.document-core:
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  ans.cda.fr.tddui:
+    tag: [CI-SIS]
+    categorie: [MS]
+    domaine: []
+
+  # --- FHIR ---
+  ans.fhir.fr.annuaire:
+    tag: [CI-SIS]
+    categorie: [PROJ]
+    domaine: [ITInfrastructure]          # annuaire de type Care Services Directory
+  ans.fhir.fr.cdl:
+    tag: []
+    categorie: []
+    domaine: []
+  ans.fhir.fr.cds:
+    tag: []
+    categorie: []
+    domaine: []
+  ans.fhir.fr.document-core:
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  ans.fhir.fr.eclaire:
+    tag: []
+    categorie: [PROJ]                    # projet ECLAIRE (essais cliniques)
+    domaine: [QualityResearchPublicHealth]
+  ans.fhir.fr.eprescription:
+    tag: []
+    categorie: []
+    domaine: [Pharmacy]
+  ans.fhir.fr.gap:
+    tag: [CI-SIS]
+    categorie: []
+    domaine: [PatientCareCoordination]
+  ans.fhir.fr.mesures:
+    tag: [CI-SIS]
+    categorie: []
+    domaine: []
+  ans.fhir.fr.mss:
+    tag: []
+    categorie: [PROJ]
+    domaine: []
+  ans.fhir.fr.nde:
+    tag: []
+    categorie: []
+    domaine: [ITInfrastructure]          # notifications d'événements
+  ans.fhir.fr.pdsm:
+    tag: [CI-SIS]
+    categorie: []
+    domaine: [ITInfrastructure]          # partage de documents en mobilité (type MHD)
+  ans.fhir.fr.ror:
+    tag: []
+    categorie: [PROJ]
+    domaine: [ITInfrastructure]          # répertoire de ressources de type Care Services Directory
+  ans.fhir.fr.ruim:
+    tag: []
+    categorie: []
+    domaine: [Pharmacy]
+  ans.fhir.fr.sas:
+    tag: [CI-SIS]
+    categorie: [PROJ]
+    domaine: []
+  ans.fhir.fr.sdo:
+    tag: []
+    categorie: [MS]
+    domaine: []
+  ans.fhir.fr.tddui:
+    tag: [CI-SIS]
+    categorie: [MS]
+    domaine: []
+  ans.fhir.fr.tde:
+    tag: []
+    categorie: []
+    domaine: [ITInfrastructure]          # traçabilité des événements (audit)
+  ans.fhir.fr.tdmi:
+    tag: [CI-SIS]
+    categorie: [HOP]
+    domaine: [Devices]
+  ans.fhir.fr.telesurveillance:
+    tag: []
+    categorie: [TLM]
+    domaine: [Devices]
+
+  # --- HL7v2 ---
+  ans.hl7v2.fr.teleradiologie:
+    tag: [CI-SIS]
+    categorie: [IMG]
+    domaine: [Radiology]
+  ans.hl7v2.fr.trans-cda-mss:
+    tag: [CI-SIS]
+    categorie: []
+    domaine: []
+  ans.hl7v2.fr.trans-cda-r2:
+    tag: [CI-SIS]
+    categorie: []
+    domaine: []
+
+  # --- IGs ans.fr.* (modèles, terminologies, documentation) ---
+  ans.fr.doctrine:
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  ans.fr.document-core:
+    tag: [CI-SIS]
+    categorie: [REF]
+    domaine: []
+  ans.fr.documentation:
+    tag: []
+    categorie: []
+    domaine: []
+  ans.fr.mos:
+    tag: []
+    categorie: [REF]
+    domaine: []
+  ans.fr.nos:
+    tag: []
+    categorie: [REF]
+    domaine: []
+  ans.fr.pdlgc:
+    tag: []
+    categorie: [PROJ]
+    domaine: []
+  ans.fr.securisation-transport:
+    tag: []
+    categorie: [REF]
+    domaine: [ITInfrastructure]
+  ans.fr.terminologies:
+    tag: []
+    categorie: [REF]
+    domaine: []
