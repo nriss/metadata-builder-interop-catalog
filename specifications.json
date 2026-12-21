@@ -2,15 +2,15 @@
   "resourceType": "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list",
   "specifications": [
     {
-      "titre": null,
-      "description": "Première publication en concertation publique du volet CDA du guide d'implémentation Document Core.",
+      "titre": "FR Document Core (CDA)",
+      "description": "Ce guide définit les spécifications CDA des documents dématérialisés produits en France dans le domaine sanitaire et le domaine médico-social (en-tête, structure générale et corps des documents).",
       "dateDernierePublication": "2026-11-17",
       "identifiant": "ans.cda.fr.document-core",
       "version": "0.1.0-ballot",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/interop-IG-cda-document-core/main/ig",
+        "source": "https://github.com/ansforge/interop-IG-cda-document-core",
         "specification": "https://interop.esante.gouv.fr/ig/cda/document-core/"
       },
       "standard": [
@@ -28,15 +28,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu CDA et le transport des données DUI d'un logiciel DUI (SSIAD) vers un SI tiers.",
+      "titre": "Guide d'implémentation pour le contenu CDA du transfert donnees dui",
+      "description": "Définition des spécifications de l'API FHIR et du contenu CDA pour transporter les données des logiciels DUI des Services de soins infirmiers à domicile (SSIAD) destinés aux personnages âgées et aux personnes handicapées, à un SI tiers.",
       "dateDernierePublication": "2025-08-01",
       "identifiant": "ans.cda.fr.tddui",
       "version": "1.0.1",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/cda/tddui/1.0.0/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-contenu-cda-medicosocial-transfert-donnees-dui/main/ig/",
+        "source": "https://github.com/ansforge/IG-contenu-cda-medicosocial-transfert-donnees-dui",
         "specification": "https://interop.esante.gouv.fr/ig/cda/tddui/"
       },
       "standard": [
@@ -54,15 +54,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Guide d'implémentation 1.1.0 de l'API annuaire santé",
+      "titre": "Guide d'implémentation FHIR - Annuaire de santé",
+      "description": "Guide d'implémentation FHIR - Annuaire de santé",
       "dateDernierePublication": "2025-04-14",
       "identifiant": "ans.fhir.fr.annuaire",
       "version": "1.1.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/annuaire/1.1.0/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-annuaire/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-annuaire",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/annuaire/"
       },
       "standard": [
@@ -80,15 +80,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Publication 3.0.1 du guide d'implémentation cahier de liaison",
+      "titre": "Guide d'implémentation cahier de liaison",
+      "description": "Guide d'implémentation cahier de liaison",
       "dateDernierePublication": "2026-07-21",
       "identifiant": "ans.fhir.fr.cdl",
       "version": "3.0.1",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/cdl/3.0.1/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-cdl-de-sante/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-cdl-de-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/cdl/"
       },
       "standard": [
@@ -106,15 +106,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Publication 2.0.1 du guide d'implémentation cercle de soins",
+      "titre": "Cercle De Soins",
+      "description": "Le cercle de soins permet d’identifier l’ensemble des intervenants (personnes, professionnels et structures) participant à la prise en charge et aux actions de coordination du parcours de santé de la personne. Le cercle de soins d’une personne peut être échangé pour répondre aux besoins des domaines sanitaire, médico-administratif, médico-social et social.",
       "dateDernierePublication": "2025-11-17",
       "identifiant": "ans.fhir.fr.cds",
       "version": "2.0.1",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-fhir-mesures-de-sante/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-mesures-de-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/cds/"
       },
       "standard": [
@@ -132,15 +132,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Première publication en concertation publique du volet FHIR du guide d'implémentation Document Core.",
+      "titre": "FR Document Core (FHIR)",
+      "description": "Ce guide définit les spécifications FHIR des documents dématérialisés produits en France dans le domaine sanitaire et le domaine médico-social (en-tête, structure générale et corps des documents).",
       "dateDernierePublication": "2026-11-17",
       "identifiant": "ans.fhir.fr.document-core",
       "version": "0.1.0-ballot",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/interop-IG-fhir-document-core/main/ig",
+        "source": "https://github.com/ansforge/interop-IG-fhir-document-core",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/document-core/"
       },
       "standard": [
@@ -158,15 +158,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Implementation Guide de l'API FHIR pour le projet ECLAIRE. L'objectif de cet Implementation Guide est de définir les spécifications de l’API REST (FHIR) pour interroger la base de données ECLAIRE qui recensera les essais cliniques.",
+      "titre": "Implementation Guide FHIR pour le projet ECLAIRE, base de données qui recense les essais cliniques en France",
+      "description": "Implementation Guide FHIR pour le projet ECLAIRE, base de données qui recense les essais cliniques en France",
       "dateDernierePublication": "2024-02-26",
       "identifiant": "ans.fhir.fr.eclaire",
       "version": "0.3.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-fhir-essais-cliniques/ig/main/",
+        "source": "https://github.com/ansforge/IG-fhir-essais-cliniques",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/eclaire/"
       },
       "standard": [
@@ -184,15 +184,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Première publication en concertation publique de ce guide d'implémentation sur la prescription électronique de médicaments",
+      "titre": "Guide d'implémentation de la ePrescription",
+      "description": "Ce guide définit les spécifications FHIR pour les échanges liés à la prescription électronique de médicaments en France, de la HAS et des standards européens (IHE MPD, eHN).",
       "dateDernierePublication": "2026-05-11",
       "identifiant": "ans.fhir.fr.eprescription",
       "version": "1.1.0-ballot",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/eprescription/1.1.0-ballot/change-log.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-ePrescription/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-ePrescription",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/eprescription/"
       },
       "standard": [
@@ -210,15 +210,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Première version de la documentation du volet CI-SIS Gestion d'Agendas Partagés au format IG.",
+      "titre": "Guide d'implémentation FHIR - Gestion d'Agendas Partagés",
+      "description": "Guide d'implémentation FHIR - Gestion d'Agendas Partagés",
       "dateDernierePublication": "2024-04-29",
       "identifiant": "ans.fhir.fr.gap",
       "version": "3.0.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-fhir-gestion-agendas-partages/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-gestion-agendas-partages",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/gap/"
       },
       "standard": [
@@ -236,15 +236,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Publication 3.2.0 du guide d'implémentation Mesures de Santé",
+      "titre": "Guide d'implémentation FHIR - Mesures de santé",
+      "description": "Guide d'implémentation FHIR - Mesures de santé",
       "dateDernierePublication": "2026-02-18",
       "identifiant": "ans.fhir.fr.mesures",
       "version": "3.2.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/mesures/3.2.0/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-mesures-de-sante/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-mesures-de-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/mesures/"
       },
       "standard": [
@@ -262,15 +262,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Guide d'implémentation 0.1.0 de l'API Messagerie Sécurisée de Santé (MSSanté)",
+      "titre": "API Messagerie Sécurisée de Santé (MSSanté)",
+      "description": "Cet Implementation Guide décrit l'API FHIR pour la messagerie sécurisée de santé (MSSanté).",
       "dateDernierePublication": "2026-10-09",
       "identifiant": "ans.fhir.fr.mss",
       "version": "0.1.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/mss/0.1.0/change-log.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-api-messagerie-securisee-sante/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-api-messagerie-securisee-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/mss/"
       },
       "standard": [
@@ -288,15 +288,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Ce guide décrit les mechanismes de notification d'évènements.",
+      "titre": "Volet Traçabilité des notifications d'événements",
+      "description": "Ce guide décrit un mécanisme de notification d'évènements permettant d'informer automatiquement une personne lorsqu'un évènement survient au cours de sa prise en charge.",
       "dateDernierePublication": "2026-03-13",
       "identifiant": "ans.fhir.fr.nde",
       "version": "3.0.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/nde/3.0.0/change-log.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-notification-evenements/main/ig/",
+        "source": "https://github.com/ansforge/interop-ig-fhir-notification-evenements",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/nde/"
       },
       "standard": [
@@ -314,15 +314,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Guide d`Implémentation FHIR de partage de documents de santé en mobilité.",
+      "titre": "Partage de Documents de Santé en mobilité (PDSm)",
+      "description": "Il s’agit d’un volet de la couche service spécifiant les modalités de partage de documents sans contraindre ces derniers. Les spécifications liées aux documents de santé constituent les volets de la couche métier du CI-SIS.",
       "dateDernierePublication": "2026-01-15",
       "identifiant": "ans.fhir.fr.pdsm",
       "version": "3.1.1",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/pdsm/3.1.1/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-partage-de-documents-de-sante/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-partage-de-documents-de-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/pdsm/"
       },
       "standard": [
@@ -340,15 +340,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "release 0.7.0",
+      "titre": "Répertoire national de l’Offre et des Ressources en santé et accompagnement médico-social",
+      "description": "Spécifications de l'API FHIR et ressources de conformité basées sur le modèle d'exposition 3.0 du ROR",
       "dateDernierePublication": "2026-04-29",
       "identifiant": "ans.fhir.fr.ror",
       "version": "0.7.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/ror/0.7.0/change-log.html#version-0-7-0",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-repertoire-offre-ressources-sante/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-repertoire-offre-ressources-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/ror/"
       },
       "standard": [
@@ -366,15 +366,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Première release du guide d'implémentation FHIR du Référentiel Unique de l'Interopérabilité du Médicament (RUIM)",
+      "titre": "Référentiel Unique de l'Interopérabilité du Médicament",
+      "description": "Le Référentiel Unique de l'Interopérabilité du Médicament (RUIM) est un guide d'implémentation FHIR définissant les profils et ressources nécessaires à la standardisation des données médicament en France. Il spécifie la structure des CodeSystems de spécialités pharmaceutiques identifiées par leur code CIP-13, en alignement avec les travaux de l'ANS, de l'ANSM et des standards européens.",
       "dateDernierePublication": "2026-03-30",
       "identifiant": "ans.fhir.fr.ruim",
       "version": "0.0.1",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-referentiel-medicament/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-referentiel-medicament",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/ruim/"
       },
       "standard": [
@@ -392,15 +392,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Publication 1.2.0 du guide d'implémentation Service d'accès aux soins. Cette release ajoute la spécification de redescente des informations de RDV aux LRM",
+      "titre": "Service d'Accès aux Soins",
+      "description": "Le guide d'implémentation SAS décrit les spécifications à mettre en oeuvre par les éditeurs réalisant des travaux d'interopérabilité avec la plateforme numérique du SAS",
       "dateDernierePublication": "2025-11-24",
       "identifiant": "ans.fhir.fr.sas",
       "version": "1.2.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-fhir/service-acces-aux-soins/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/sas/"
       },
       "standard": [
@@ -418,15 +418,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Ce document présente les spécifications techniques du volet « SI-ESMS » (ST SI-ESMS). Ces dernières spécifient les échanges d’information entre le Système d’Information de Suivi des Orientations (SI-SdO) et le Système d'Information des Etablissements et Services Médico-Sociaux (SI-ESMS) suite à une notification de décision d’orientation prise par la Commission des Droits et de l’Autonomie des Personnes Handicapées (CDAPH).",
+      "titre": "Médicosocial - Suivi Décisions Orientation",
+      "description": "Spécification des échanges d’information entre le Système d’Information de Suivi des Orientations (SI-SdO) et le Système d’Information des Etablissements et Services Médico-Sociaux (SI-ESMS) suite à une notification de décision d’orientation prise par la Commission des Droits et de l’Autonomie des Personnes Handicapées (CDAPH).",
       "dateDernierePublication": "2026-06-29",
       "identifiant": "ans.fhir.fr.sdo",
       "version": "4.0.7",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/sdo/4.0.7/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-medicosocial-suivi-decisions-orientation/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-medicosocial-suivi-decisions-orientation",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/sdo/"
       },
       "standard": [
@@ -444,15 +444,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu et le transport des données DUI d'un logiciel DUI vers un autre logiciel DUI ou un SI tiers.",
+      "titre": "Médicosocial - Transfert de données DUI",
+      "description": "Documentation du Transfert de Données Dossier Usager Informatisé (TDDUI)",
       "dateDernierePublication": "2026-07-22",
       "identifiant": "ans.fhir.fr.tddui",
       "version": "2.4.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/tddui/2.4.0/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-medicosocial-transfert-donnees-dui/ig/main/",
+        "source": "https://github.com/ansforge/IG-fhir-medicosocial-transfert-donnees-dui",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/tddui/"
       },
       "standard": [
@@ -470,15 +470,15 @@
       ]
     },
     {
-      "titre": null,
+      "titre": "Volet Traçabilité des événements",
       "description": "Ce guide décrit les échanges de données de santé dans le domaine de la traçabilité des événements",
       "dateDernierePublication": "2026-03-13",
       "identifiant": "ans.fhir.fr.tde",
       "version": "2.0.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/tde/2.0.0/change-log.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-tracabilite-evenements/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-tracabilite-evenements",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/tde/"
       },
       "standard": [
@@ -496,15 +496,15 @@
       ]
     },
     {
-      "titre": null,
+      "titre": "Volet Traçabilité des Dispositifs Médicaux Implantables",
       "description": "Ce guide d’implémentation (IG) décrit les mécanismes d’interopérabilité permettant d’assurer la traçabilité des dispositifs médicaux implantables (DMI) au sein d’un établissement de santé.",
       "dateDernierePublication": "2026-03-05",
       "identifiant": "ans.fhir.fr.tdmi",
       "version": "3.0.0-ballot",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/tdmi/3.0.0-ballot/change-log.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-tracabilite-dmi/main/ig/",
+        "source": "https://github.com/ansforge/interop-ig-fhir-tracabilite-dmi",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/tdmi/"
       },
       "standard": [
@@ -522,15 +522,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Publication 0.1.0 du guide d'implémentation télésurveillance",
+      "titre": "Guide d'implémentation de la télésurveillance",
+      "description": "Guide d'implémentation de la télésurveillance permettant la transmission de résultats de questionnaire",
       "dateDernierePublication": "2024-10-10",
       "identifiant": "ans.fhir.fr.telesurveillance",
       "version": "0.1.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-fhir-telesurveillance-de-sante/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-telesurveillance-de-sante",
         "specification": "https://interop.esante.gouv.fr/ig/fhir/telesurveillance/"
       },
       "standard": [
@@ -548,15 +548,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Version intégrant le traitement de retours de [concertation](https://participez.esante.gouv.fr/project/mise-a-jour-de-la-gouvernance-et-de-la-doctrine-du-ci-sis/presentation/presentation)",
+      "titre": "Doctrine et gouvernance du cadre d'interopérabilité des systèmes d'informations en santé (CI-SIS).",
+      "description": "Doctrine et gouvernance du cadre d'interopérabilité des systèmes d'informations en santé (CI-SIS).",
       "dateDernierePublication": "2025-06-30",
       "identifiant": "ans.fr.doctrine",
       "version": "0.1.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/doctrine/0.1.0/change-log.html#version-010",
+        "ciBuild": "https://ansforge.github.io/IG-doctrine-ci-sis/main/ig/",
+        "source": "https://github.com/ansforge/IG-doctrine-ci-sis",
         "specification": "https://interop.esante.gouv.fr/ig/doctrine/"
       },
       "standard": [],
@@ -572,15 +572,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Première publication en concertation publique du volet modèle métier du guide d'implémentation Document Core.",
+      "titre": "FR Document Core (Modèle métier)",
+      "description": "Ce guide définit le modèle logique métier des documents dématérialisés produits en France dans le domaine sanitaire et le domaine médico-social, ainsi que les correspondances entre ce modèle et les structures CDA et FHIR.",
       "dateDernierePublication": "2026-11-18",
       "identifiant": "ans.fr.document-core",
       "version": "0.1.0-ballot",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/interop-IG-metier-document-core/main/ig",
+        "source": "https://github.com/ansforge/interop-IG-metier-document-core",
         "specification": "https://interop.esante.gouv.fr/ig/document-core/"
       },
       "standard": [],
@@ -596,15 +596,15 @@
       ]
     },
     {
-      "titre": null,
+      "titre": "Documentation des guides d'implémentation de l'ANS",
       "description": "Documentation des guides d'implémentation de l'ANS",
       "dateDernierePublication": "2026-06-18",
       "identifiant": "ans.fr.documentation",
       "version": "0.1.11",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/documentation/0.1.11/changes.html",
+        "ciBuild": "https://ansforge.github.io/IG-documentation/ig/main",
+        "source": "https://github.com/ansforge/IG-documentation",
         "specification": "https://interop.esante.gouv.fr/ig/documentation/"
       },
       "standard": [],
@@ -620,15 +620,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Le Modèle des Objets de Santé (MOS) est le référentiel socle de l'interopérabilité en santé en France. Il décrit de manière homogène et neutre vis-à-vis des technologies les concepts métiers partagés entre les systèmes d'information de santé : professionnels, structures, personnes prises en charge, dispositifs médicaux, etc.",
+      "titre": "Modèle des Objets de Santé (MOS)",
+      "description": "Le Modèle des Objets de Santé (MOS) est le référentiel socle de l'interopérabilité en santé en France. Il décrit de manière homogène et neutre les concepts métiers partagés entre les systèmes d'information de santé : professionnels, structures, personnes prises en charge, dispositifs médicaux, etc.",
       "dateDernierePublication": "2026-04-20",
       "identifiant": "ans.fr.mos",
       "version": "0.1.0-ballot",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/mos/0.1.0-ballot/change_notes.html",
+        "ciBuild": "https://ansforge.github.io/IG-modele-objets-sante/main/ig/",
+        "source": "https://github.com/ansforge/IG-modele-objets-sante",
         "specification": "https://interop.esante.gouv.fr/ig/mos/"
       },
       "standard": [],
@@ -644,15 +644,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "version de janvier  2025",
+      "titre": "Guide d'implémentation des NOS",
+      "description": "Guide d'implémentation FHIR - NOS",
       "dateDernierePublication": "2025-02-11",
       "identifiant": "ans.fr.nos",
       "version": "1.5.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-NOS/ig/main/",
+        "source": "https://github.com/ansforge/IG-NOS",
         "specification": "https://interop.esante.gouv.fr/ig/nos/"
       },
       "standard": [],
@@ -668,15 +668,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Version post-concertation pour mise en œuvre. Ce guide présente les spécifications fonctionnelles et techniques du volet Portabilité des données des Logiciels de Gestion de Cabinet (LGC). Ces dernières spécifient la structure d'une archive de Portabilité échangée entre deux logiciels",
+      "titre": "Portabilité des données des Logiciels de Gestion de Cabinet (LGC)",
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Portabilité des données LGC » (PDLGC). Ces dernières spécifient l'architecture d'une archive de Portabilité permettant l'export de données d'un LGC à un autre.",
       "dateDernierePublication": "2026-12-18",
       "identifiant": "ans.fr.pdlgc",
       "version": "0.1.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/pdlgc/0.1.0/change-log.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-portabilite-lgc/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-portabilite-lgc",
         "specification": "https://interop.esante.gouv.fr/ig/pdlgc/"
       },
       "standard": [],
@@ -692,15 +692,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Prise en compte des demandes de changements sur les flux OAUTH2 : ajout de l'attribut cnf dans l'acces token API (certificate binding),suppression de l'attribut nonce dans l'access token API, correction sur la valeur de l'attribut subject_token_type dans la requête OAUTH2 token exchange, ajout d'une précision sur la valeur de l'attribut aud dans l'access token API, suppression du paramètre Authorization Basic de la requête OAUTH2 token exchange",
+      "titre": "Sécurisation de la couche transport API REST",
+      "description": "Volet transport du CI-SIS qui décrit les modalités de sécurisation des APIs REST et des APIs ProSantéConnectées",
       "dateDernierePublication": "2023-12-05",
       "identifiant": "ans.fr.securisation-transport",
       "version": "1.2.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-securisation-transport-api-rest/ig/main/",
+        "source": "https://github.com/ansforge/IG-securisation-transport-api-rest",
         "specification": "https://interop.esante.gouv.fr/ig/securisation-transport/"
       },
       "standard": [],
@@ -716,15 +716,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Version octobre 2026",
+      "titre": "Guide d'implémentation des terminologies de Santé",
+      "description": "Version avril 2025",
       "dateDernierePublication": "2026-11-02",
       "identifiant": "ans.fr.terminologies",
       "version": "1.15.0",
       "liens": {
         "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "ciBuild": "https://ansforge.github.io/IG-terminologie-de-sante/ig/main/",
+        "source": "https://github.com/ansforge/IG-terminologie-de-sante",
         "specification": "https://interop.esante.gouv.fr/terminologies/"
       },
       "standard": [],
@@ -740,15 +740,15 @@
       ]
     },
     {
-      "titre": null,
+      "titre": "Volet Téléradiologie",
       "description": "Ce guide décrit les échanges de données de santé dans le domaine de la téléradiologie",
       "dateDernierePublication": "2026-06-12",
       "identifiant": "ans.hl7v2.fr.teleradiologie",
       "version": "0.2.0",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/hl7v2/teleradiologie/0.2.0/change-log.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-hl7v2-teleradiologie/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-hl7v2-teleradiologie",
         "specification": "https://interop.esante.gouv.fr/ig/hl7v2/teleradiologie/"
       },
       "standard": [
@@ -766,15 +766,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Nouvelle version mineure du volet transmission au LPS d'un document CDA provenant d'un courriel MSSanté.",
+      "titre": "[CI-SIS]Volet transmission au LPS d'un document CDA provenant d'un courriel MSSanté",
+      "description": "Ce volet du CI-SIS décrit la possibilité pour un logiciel métier d'une organisation de déléguer à un acteur tiers, la plateforme d'intermédiation (PFI), la capacité de traiter un courriel entrant provenant d'une BAL MSSanté et de générer à partir de ce courriel une demande d'intégration ou de remplacement ou de suppression d'un document clinique en direction de l'application métier consommatrice. Ce volet est à considérer par le lecteur en association avec un autre volet du CI_SIS, le volet « Transmission de document(s) CDA en HL7v2 » de façon à avoir une vision de bout en bout des échanges au travers de la MSSanté (du CREATEUR de la demande de traitement sur un document vers le CONSOMMATEUR final de cette demande).",
       "dateDernierePublication": "2025-03-04",
       "identifiant": "ans.hl7v2.fr.trans-cda-mss",
       "version": "1.1.2",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-mss/1.1.2/change-log.html#version-112",
+        "ciBuild": "https://ansforge.github.io/IG-hl7v2-volet-trans-lps-doc-cda-courriel-mss/main/ig/",
+        "source": "https://github.com/ansforge/IG-hl7v2-volet-trans-lps-doc-cda-courriel-mss",
         "specification": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-mss/"
       },
       "standard": [
@@ -792,15 +792,15 @@
       ]
     },
     {
-      "titre": null,
-      "description": "Nouvelle version mineure du volet transmission d'un document CDA-R2 en HL7v2.",
+      "titre": "[CI-SIS]Volet de transmission d'un document CDA-R2 en HL7v2",
+      "description": "Ce document est une spécification d'une transaction de demande de transmission/remplacement/suppression de document(s) clinique(s) en intra-organisation entre un système créateur de documents et une PFI (plateforme d'intermédiation), dans l'objectif de partager et/ou d'échanger ces documents avec les acteurs externes à l'établissement pour : \n Publication de document(s) clinique(s) du patient au DMP (Dossier Médical Partagé),\n Envoi de document(s) clinique(s) du patient à différents destinataires externes à l'établissement au moyen de la MSSanté (Messagerie Sécurisée de Santé)",
       "dateDernierePublication": "2025-03-04",
       "identifiant": "ans.hl7v2.fr.trans-cda-r2",
       "version": "2.1.2",
       "liens": {
-        "historique": null,
-        "ciBuild": null,
-        "source": null,
+        "historique": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-r2/2.1.2/change-log.html#version-212",
+        "ciBuild": "https://ansforge.github.io/IG-hl7v2-volet-transmission-document-cda-r2/main/ig/",
+        "source": "https://github.com/ansforge/IG-hl7v2-volet-transmission-document-cda-r2",
         "specification": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-r2/"
       },
       "standard": [
