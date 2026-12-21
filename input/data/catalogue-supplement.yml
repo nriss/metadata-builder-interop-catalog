@@ -57,6 +57,10 @@ specifications:
     tag: []
     categorie: []
     domaine: [Pharmacy]
+    porteur:                              # publisher de l'IG : Interop'Santé (et non ANS)
+      - name: InteropSanté
+        contact: "http://interopsante.org/"
+        type: [Mainteneur, Auteur, PointDeContact]
   ans.fhir.fr.gap:
     tag: [CI-SIS]
     categorie: []
@@ -622,4 +626,26 @@ ajouts:
         type: []
     tag: [CI-SIS]
     categorie: [VAC]
+    domaine: []
+
+  # --- Autres ajouts (IG publiés hors des package-feed.xml de interop.esante.gouv.fr) ---
+  # FR Core : publié sur hl7.fr (pas de package-feed.xml). Valeurs lues dans ImplementationGuide-hl7.fhir.fr.core.json
+  # et package-list.json (version courante 2.2.0 ; la 3.0.0-ballot est une pré-version). Porteur : InteropSanté.
+  hl7.fhir.fr.core:
+    titre: "Guide d'implémentation FR Core"
+    description: "Guide d'implémentation FR Core définissant la structuration générique de FHIR en France. Socle de référence à utiliser systématiquement dans tout projet FHIR français."
+    version: "2.2.0"
+    dateDernierePublication: "2026-03-25"
+    standard: [FHIR]
+    liens:
+      specification: "https://hl7.fr/ig/fhir/core/"
+      historique: "https://hl7.fr/ig/fhir/core/history.html"
+      ciBuild: "https://interop-sante.github.io/hl7.fhir.fr.core/main/ig"
+      source: "https://github.com/Interop-Sante/hl7.fhir.fr.core"
+    porteur:
+      - name: InteropSanté
+        contact: "fhir@interopsante.org"
+        type: [Mainteneur, Auteur, PointDeContact]
+    tag: []
+    categorie: [REF]
     domaine: []
