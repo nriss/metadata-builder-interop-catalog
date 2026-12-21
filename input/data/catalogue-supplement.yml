@@ -26,6 +26,7 @@ flux:
 defauts:
   porteur:
     - name: ANS
+      contact: ci-sis@esante.gouv.fr
       type: [Mainteneur, Auteur, PointDeContact]
 
 specifications:
@@ -196,10 +197,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-structuration-minimale-de-documents-de-sante"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [REF]
     domaine: []
@@ -211,10 +208,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [REF]
     domaine: []
@@ -226,10 +219,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-compte-rendu-consultation-pr%C3%A9-anesth%C3%A9sique"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [ANEST]
     domaine: []
@@ -241,10 +230,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-compte-rendu-anesth%C3%A9sie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [ANEST]
     domaine: []
@@ -256,10 +241,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [AVC]
     domaine: []
@@ -271,10 +252,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-bio-trod"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [BIO]
     domaine: [PathologyLaboratoryMedicine]
@@ -286,10 +263,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [BIO]
     domaine: [PathologyLaboratoryMedicine]
@@ -301,10 +274,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-cr-gm-compte-rendu-de-genetique-moleculaire"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CANCER]
     domaine: []
@@ -316,10 +285,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-cancer-d2lm-dematerialisation-de-la-seconde-lecture-de-mammographie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CANCER]
     domaine: []
@@ -331,10 +296,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-frcp-fiche-de-reunion-de-concertation-pluridisciplinaire"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CANCER]
     domaine: []
@@ -346,10 +307,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CANCER]
     domaine: []
@@ -361,10 +318,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-card-f-prc-cardiologie-fiches-patient-risque-en-cardiologie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CARD]
     domaine: []
@@ -376,10 +329,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-cnam-hr-historique-des-remboursements"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [REMB]
     domaine: []
@@ -391,10 +340,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CSE]
     domaine: []
@@ -406,10 +351,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CSE]
     domaine: []
@@ -421,10 +362,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CSE]
     domaine: []
@@ -436,10 +373,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-cse-mesures-de-lenfant"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [CSE]
     domaine: []
@@ -451,10 +384,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-dlu-dossier-de-liaison-durgence"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: []
     domaine: []
@@ -466,10 +395,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-eprescription-de-produits-de-sante-medicaments-etou-dispositifs-medicaux"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [DISP]
     domaine: [Pharmacy]
@@ -481,10 +406,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-edispensation-de-medicaments"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [DISP]
     domaine: [Pharmacy]
@@ -496,10 +417,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-idl-informations-de-liaison"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: []
     domaine: []
@@ -511,10 +428,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-img-demande-dactes-dimagerie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [IMG]
     domaine: [Radiology]
@@ -526,10 +439,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-imagerie-cr-imagerie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [IMG]
     domaine: [Radiology]
@@ -541,10 +450,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-synthese-medicale"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [REF]
     domaine: []
@@ -556,10 +461,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-obp-obstetrique-et-perinatalite"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [OBP]
     domaine: []
@@ -571,10 +472,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-oph-bre"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [OPH]
     domaine: [EyeCare]
@@ -586,10 +483,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-oph-cr-rtn-compte-rendu-de-retinographie"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [OPH]
     domaine: [EyeCare]
@@ -601,10 +494,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-sdm-mr-set-de-donnees-minimum-maladies-rares"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: []
     domaine: []
@@ -616,10 +505,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/volet-tlm-telemedecine"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [TLM]
     domaine: []
@@ -631,10 +516,6 @@ ajouts:
     standard: [CDA]
     liens:
       specification: "https://esante.gouv.fr/node/12535"
-    porteur:
-      - name: ANS
-        contact: null
-        type: []
     tag: [CI-SIS]
     categorie: [VAC]
     domaine: []
