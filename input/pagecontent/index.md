@@ -33,5 +33,5 @@ Un fichier annexe (par exemple YAML ou JSON, versionné dans ce dépôt) qui con
 | 0 | Initialisation de l'IG à partir de [IG-modele](https://github.com/ansforge/IG-modele), workflow CI, plan | Fait |
 | 1 | Inventaire des champs disponibles dans les `package-feed.xml` et mapping vers `SpecificationMetadata` : voir [Données manquantes dans les package-feed](donnees-manquantes.html) | Fait |
 | 2 | Écriture du script de collecte ([`scripts/generate_catalog.py`](https://github.com/nriss/metadata-builder-interop-catalog/blob/main/scripts/generate_catalog.py)) | Fait |
-| 3 | Définition du format et constitution du fichier annexe | À faire |
+| 3 | Définition du format et constitution du fichier annexe : [`catalogue-supplement.yml`](https://github.com/nriss/metadata-builder-interop-catalog/blob/main/input/data/catalogue-supplement.yml) (`tag`, `categorie`, `domaine` ; le reste est à compléter) | En cours |
 | 4 | Intégration du script dans un workflow GitHub qui publie `specifications.json` sur la branche [`catalog-data`](https://github.com/nriss/metadata-builder-interop-catalog/tree/catalog-data) | Fait |
