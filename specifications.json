@@ -2,8 +2,8 @@
   "resourceType": "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list",
   "specifications": [
     {
-      "titre": "ANEST-CR-ANEST - Compte-rendu d'anesthésie",
-      "description": "ANEST-CR-ANEST - Compte-rendu d'anesthésie",
+      "titre": "Compte-rendu d'anesthésie",
+      "description": "Compte-rendu d'anesthésie",
       "dateDernierePublication": "2022-12-06",
       "identifiant": "ANEST-COMPTE-RENDU-D-ANESTHESIE",
       "version": "2022.01",
@@ -31,8 +31,8 @@
       ]
     },
     {
-      "titre": "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique",
-      "description": "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique",
+      "titre": "Compte-rendu de consultation pré-anesthésique",
+      "description": "Compte-rendu de consultation pré-anesthésique",
       "dateDernierePublication": "2022-12-06",
       "identifiant": "ANEST-COMPTE-RENDU-DE-CONSULTATION-PRE-ANESTHESIQUE",
       "version": "2022.01",
@@ -60,8 +60,8 @@
       ]
     },
     {
-      "titre": "AVC - Accident vasculaire cérébral",
-      "description": "AVC - Accident vasculaire cérébral",
+      "titre": "Accident vasculaire cérébral",
+      "description": "Accident vasculaire cérébral",
       "dateDernierePublication": "2025-09-18",
       "identifiant": "AVC",
       "version": "2022.01",
@@ -89,8 +89,8 @@
       ]
     },
     {
-      "titre": "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale",
-      "description": "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale",
+      "titre": "Compte-rendu d'examens de biologie médicale",
+      "description": "Compte-rendu d'examens de biologie médicale",
       "dateDernierePublication": "2026-04-14",
       "identifiant": "BIO-CR-BIO",
       "version": "2024.01",
@@ -121,8 +121,8 @@
       ]
     },
     {
-      "titre": "BIO-TROD - Test rapide d'orientation diagnostique",
-      "description": "BIO-TROD - Test rapide d'orientation diagnostique",
+      "titre": "Test rapide d'orientation diagnostique",
+      "description": "Test rapide d'orientation diagnostique",
       "dateDernierePublication": "2026-11-10",
       "identifiant": "BIO-TROD",
       "version": "2024.01",
@@ -153,8 +153,8 @@
       ]
     },
     {
-      "titre": "CANCER-CR-GM - Compte-rendu de génétique moléculaire",
-      "description": "CANCER-CR-GM - Compte-rendu de génétique moléculaire",
+      "titre": "Compte-rendu de génétique moléculaire",
+      "description": "Compte-rendu de génétique moléculaire",
       "dateDernierePublication": "2022-12-06",
       "identifiant": "CANCER-CR-GM",
       "version": "2022.01",
@@ -182,8 +182,8 @@
       ]
     },
     {
-      "titre": "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie",
-      "description": "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie",
+      "titre": "Dématérialisation de la seconde lecture de mammographie",
+      "description": "Dématérialisation de la seconde lecture de mammographie",
       "dateDernierePublication": "2025-03-12",
       "identifiant": "CANCER-D2LM",
       "version": "2022.01",
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "titre": "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire",
-      "description": "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire",
+      "titre": "Fiche de réunion de concertation pluridisciplinaire",
+      "description": "Fiche de réunion de concertation pluridisciplinaire",
       "dateDernierePublication": "2025-08-27",
       "identifiant": "CANCER-FRCP",
       "version": "2025.01",
@@ -240,8 +240,8 @@
       ]
     },
     {
-      "titre": "CANCER-PPS - Programme personnalisé de soins en cancérologie",
-      "description": "CANCER-PPS - Programme personnalisé de soins en cancérologie",
+      "titre": "Programme personnalisé de soins en cancérologie",
+      "description": "Programme personnalisé de soins en cancérologie",
       "dateDernierePublication": "2025-08-27",
       "identifiant": "CANCER-PPS",
       "version": "2025.01",
@@ -269,8 +269,8 @@
       ]
     },
     {
-      "titre": "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie",
-      "description": "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie",
+      "titre": "Cardiologie : Fiches patient à risque en cardiologie",
+      "description": "Cardiologie : Fiches patient à risque en cardiologie",
       "dateDernierePublication": "2025-03-25",
       "identifiant": "CARD-F-PRC",
       "version": "2022.01",
@@ -298,8 +298,8 @@
       ]
     },
     {
-      "titre": "CNAM-HR - Données de remboursement",
-      "description": "CNAM-HR - Données de remboursement",
+      "titre": "Données de remboursement",
+      "description": "Données de remboursement",
       "dateDernierePublication": "2024-05-17",
       "identifiant": "CNAM-HR",
       "version": "2021.01",
@@ -327,8 +327,8 @@
       ]
     },
     {
-      "titre": "CSE-CS24 - 3ème certificat de santé de l'enfant",
-      "description": "CSE-CS24 - 3ème certificat de santé de l'enfant",
+      "titre": "3ème certificat de santé de l'enfant",
+      "description": "3ème certificat de santé de l'enfant",
       "dateDernierePublication": "2026-09-04",
       "identifiant": "CSE-CS24",
       "version": "2025.01",
@@ -356,8 +356,8 @@
       ]
     },
     {
-      "titre": "CSE-CS8 - 1er certificat de santé de l'enfant",
-      "description": "CSE-CS8 - 1er certificat de santé de l'enfant",
+      "titre": "1er certificat de santé de l'enfant",
+      "description": "1er certificat de santé de l'enfant",
       "dateDernierePublication": "2026-07-23",
       "identifiant": "CSE-CS8",
       "version": "2026.01",
@@ -385,8 +385,8 @@
       ]
     },
     {
-      "titre": "CSE-CS9 - 2ème certificat de santé de l'enfant",
-      "description": "CSE-CS9 - 2ème certificat de santé de l'enfant",
+      "titre": "2ème certificat de santé de l'enfant",
+      "description": "2ème certificat de santé de l'enfant",
       "dateDernierePublication": "2026-07-23",
       "identifiant": "CSE-CS9",
       "version": "2025.01",
@@ -414,8 +414,8 @@
       ]
     },
     {
-      "titre": "CSE-MDE - Mesures de l'enfant",
-      "description": "CSE-MDE - Mesures de l'enfant",
+      "titre": "Mesures de l'enfant",
+      "description": "Mesures de l'enfant",
       "dateDernierePublication": "2023-03-07",
       "identifiant": "CSE-MDE",
       "version": "2023.01",
@@ -443,8 +443,8 @@
       ]
     },
     {
-      "titre": "DLU - Dossier de liaison d'urgence",
-      "description": "DLU - Dossier de liaison d'urgence",
+      "titre": "Dossier de liaison d'urgence",
+      "description": "Dossier de liaison d'urgence",
       "dateDernierePublication": "2025-11-18",
       "identifiant": "DLU",
       "version": "2025.01",
@@ -469,8 +469,8 @@
       ]
     },
     {
-      "titre": "IDL - Informations de liaison",
-      "description": "IDL - Informations de liaison",
+      "titre": "Informations de liaison",
+      "description": "Informations de liaison",
       "dateDernierePublication": "2022-12-06",
       "identifiant": "IDL",
       "version": "2022.01",
@@ -495,8 +495,8 @@
       ]
     },
     {
-      "titre": "IMG-CR-IMG - Compte-rendu d'imagerie",
-      "description": "IMG-CR-IMG - Compte-rendu d'imagerie",
+      "titre": "Compte-rendu d'imagerie",
+      "description": "Compte-rendu d'imagerie",
       "dateDernierePublication": "2025-12-12",
       "identifiant": "IMG-CR-IMG",
       "version": "2024.01",
@@ -527,8 +527,8 @@
       ]
     },
     {
-      "titre": "IMG-DA-IMG - Demande d'actes d'imagerie",
-      "description": "IMG-DA-IMG - Demande d'actes d'imagerie",
+      "titre": "Demande d'actes d'imagerie",
+      "description": "Demande d'actes d'imagerie",
       "dateDernierePublication": "2024-02-20",
       "identifiant": "IMG-DA-IMG",
       "version": "2024.01",
@@ -559,8 +559,8 @@
       ]
     },
     {
-      "titre": "IPS-FR - Synthèse médicale",
-      "description": "IPS-FR - Synthèse médicale",
+      "titre": "Synthèse médicale",
+      "description": "Synthèse médicale",
       "dateDernierePublication": "2025-10-13",
       "identifiant": "IPS-FR",
       "version": "2024.01",
@@ -617,8 +617,8 @@
       ]
     },
     {
-      "titre": "OBP - Obstétrique et périnatalité",
-      "description": "OBP - Obstétrique et périnatalité",
+      "titre": "Obstétrique et périnatalité",
+      "description": "Obstétrique et périnatalité",
       "dateDernierePublication": "2024-01-03",
       "identifiant": "OBP",
       "version": "2024.01",
@@ -646,8 +646,8 @@
       ]
     },
     {
-      "titre": "OPH-BRE - Ophtalmologie - Bilan de réfraction",
-      "description": "OPH-BRE - Ophtalmologie - Bilan de réfraction",
+      "titre": "Ophtalmologie - Bilan de réfraction",
+      "description": "Ophtalmologie - Bilan de réfraction",
       "dateDernierePublication": "2022-12-21",
       "identifiant": "OPH-BRE",
       "version": "2022.02",
@@ -678,8 +678,8 @@
       ]
     },
     {
-      "titre": "OPH-CR-RTN - Compte-rendu de rétinographie",
-      "description": "OPH-CR-RTN - Compte-rendu de rétinographie",
+      "titre": "Compte-rendu de rétinographie",
+      "description": "Compte-rendu de rétinographie",
       "dateDernierePublication": "2022-12-06",
       "identifiant": "OPH-CR-RTN",
       "version": "2022.01",
@@ -710,8 +710,8 @@
       ]
     },
     {
-      "titre": "SDM-MR - Set de données - maladies rares",
-      "description": "SDM-MR - Set de données - maladies rares",
+      "titre": "Set de données - maladies rares",
+      "description": "Set de données - maladies rares",
       "dateDernierePublication": "2025-12-10",
       "identifiant": "SDM-MR",
       "version": "2025.01",
@@ -765,8 +765,8 @@
       ]
     },
     {
-      "titre": "TLM - Télémédecine",
-      "description": "TLM - Télémédecine",
+      "titre": "Télémédecine",
+      "description": "Télémédecine",
       "dateDernierePublication": "2026-05-05",
       "identifiant": "TLM",
       "version": "2026.01",
@@ -794,8 +794,8 @@
       ]
     },
     {
-      "titre": "VAC - Vaccination",
-      "description": "VAC - Vaccination",
+      "titre": "Vaccination",
+      "description": "Vaccination",
       "dateDernierePublication": "2026-03-02",
       "identifiant": "VAC",
       "version": "2023.01",
@@ -1808,8 +1808,8 @@
       ]
     },
     {
-      "titre": "eDisp-MED - eDispensation de médicaments",
-      "description": "eDisp-MED - eDispensation de médicaments",
+      "titre": "eDispensation de médicaments",
+      "description": "eDispensation de médicaments",
       "dateDernierePublication": "2024-11-21",
       "identifiant": "eDisp-MED",
       "version": "2024.01",
@@ -1840,8 +1840,8 @@
       ]
     },
     {
-      "titre": "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
-      "description": "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
+      "titre": "ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
+      "description": "ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
       "dateDernierePublication": "2024-11-18",
       "identifiant": "eP-MED-DM",
       "version": "2024.01",
