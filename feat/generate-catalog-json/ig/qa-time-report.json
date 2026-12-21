@@ -1,0 +1,173 @@
+{
+  "date" : "Mon, 21 Dec, 2026 08:24:11 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-ans.fhir.fr.metadata-builder-interop-catalog.json",
+    "size" : 3301,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 20,
+      "length" : 209
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 21,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 21,
+      "length" : 96
+    },
+    {
+      "activity" : "validate",
+      "start" : 21,
+      "length" : 1603
+    },
+    {
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 23,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 24,
+      "length" : 148
+    },
+    {
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 102
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 31,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 38,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1444,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/data/features.yml",
+    "size" : 176,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 59,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/change-log.md",
+    "size" : 533,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/donnees-manquantes.md",
+    "size" : 6014,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 2921,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/ci-sis-logo.png",
+    "size" : 61365,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 23,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 25,
+      "length" : 1
+    }]
+  }]
+}

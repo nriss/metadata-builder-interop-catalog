@@ -1,0 +1,7 @@
+[{
+  "id" : "ans.fhir.fr.metadata-builder-interop-catalog",
+  "type" : "ImplementationGuide",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog/ImplementationGuide/ans.fhir.fr.metadata-builder-interop-catalog",
+  "version" : "0.1.0",
+  "name" : "MetadataBuilderInteropCatalog"
+}]

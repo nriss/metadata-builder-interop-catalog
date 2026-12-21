@@ -1,0 +1,17 @@
+{
+  "chore/porteur-par-defaut": "2026-12-21T11:10:04Z",
+  "feat/ajout-frcore": "2026-12-21T09:32:57Z",
+  "feat/ajout-volets-cda": "2026-12-21T09:28:00Z",
+  "feat/generate-catalog-json": "2026-12-21T08:25:01Z",
+  "feat/historique-history-html": "2026-12-21T08:36:48Z",
+  "feat/implementation-guide-json": "2026-12-21T08:56:59Z",
+  "feat/masque-nos": "2026-12-21T09:40:47Z",
+  "feat/merge-supplement": "2026-12-21T08:51:22Z",
+  "feat/package-list-enrichment": "2026-12-21T08:32:49Z",
+  "feat/supplement-tag-categorie-domaine": "2026-12-21T08:46:49Z",
+  "feat/tdmi-categorie-dm": "2026-12-21T10:03:54Z",
+  "fix/identifiants-cda": "2026-12-21T10:07:45Z",
+  "fix/identifiants-uniques": "2026-12-21T11:08:23Z",
+  "fix/titre-cancer-cr-gm": "2026-12-21T10:12:39Z",
+  "main": "2026-12-21T11:12:07Z"
+}

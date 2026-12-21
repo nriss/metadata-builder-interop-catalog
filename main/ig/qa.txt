@@ -1,0 +1,78 @@
+MetadataBuilderInteropCatalog : Validation Results
+=========================================
+
+err = 2, warn = 59, info = 1, broken links = 0
+IG Publisher Version: 3.0.11
+Generated Mon Dec 21 11:11:59 UTC 2026. FHIR version 4.0.1 for ans.fhir.fr.metadata-builder-interop-catalog#0.1.0 (canonical = https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog)
+ Build Errors : 1 / 59 / 0
+ /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/fsh-generated/resources/ImplementationGuide-ans.fhir.fr.metadata-builder-interop-catalog : 1 / 0 / 2
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has 2 scripts or programs in sub-folders: scripts/generate_catalog.py, scripts/validate_catalog.sh. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+ERROR: ImplementationGuide: The IG's repository has 8 scripts or programs in its root folder (/__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /root/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/artifacts.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: en/change-log.html#/html/body/div/div/div/div/div/p/a at Line 216, column 11: The link 'https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog' for "https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog" is a canonical link and is therefore unsafe with regard to versions
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/change-log.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/donnees-manquantes.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/index.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 48 column 166
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 51 column 144
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</span>" expecting "</img>" at line 61 column 18
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</p>" expecting "</img>" at line 62 column 13
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 103 column 9
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 104 column 8
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 136 column 7
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 138 column 11
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 139 column 19
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 140 column 15
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 142 column 11
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 173 column 21
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 180 column 21
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/toc.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/en/translationinfo.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/artifacts.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: fr/change-log.html#/html/body/div/div/div/div/div/p/a at Line 209, column 11: The link 'https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog' for "https://interop.esante.gouv.fr/ig/fhir/metadata-builder-interop-catalog" is a canonical link and is therefore unsafe with regard to versions
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/change-log.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/donnees-manquantes.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/index.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 48 column 166
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 51 column 144
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</span>" expecting "</img>" at line 61 column 18
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</p>" expecting "</img>" at line 62 column 13
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 103 column 9
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 104 column 8
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 136 column 7
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 138 column 11
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 139 column 19
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 140 column 15
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 142 column 11
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 173 column 21
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 180 column 21
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/toc.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/fr/translationinfo.html: The html source has duplicate element ids: hl7-search-lnk. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 48 column 166
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 51 column 144
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</span>" expecting "</img>" at line 61 column 18
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</p>" expecting "</img>" at line 62 column 13
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 103 column 9
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 104 column 8
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 136 column 7
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 138 column 11
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 139 column 19
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 140 column 15
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 142 column 11
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 173 column 21
+WARNING: /__w/metadata-builder-interop-catalog/metadata-builder-interop-catalog/igSource/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 180 column 21
+WARNING: 1: An HTML fragment from the set [ip-statements.xhtml, ip-statements.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml, cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml, dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: An HTML fragment from the set [globals-table.xhtml, globals-table.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 5: An HTML fragment from the set [expansion-params.xhtml, expansion-params.xhtml] is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/ImplementationGuide-ans.fhir.fr.metadata-builder-interop-catalog.json ==
+ERROR: ImplementationGuide/ans.fhir.fr.metadata-builder-interop-catalog: ImplementationGuide.definition: ImplementationGuide.definition.resource: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/ImplementationGuide|4.0.1)
+INFORMATION: Resource: The resource ImplementationGuide/ans.fhir.fr.metadata-builder-interop-catalog could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
