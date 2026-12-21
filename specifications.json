@@ -16,8 +16,12 @@
       "standard": [
         "CDA"
       ],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -42,8 +46,12 @@
       "standard": [
         "CDA"
       ],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "MS"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -68,9 +76,15 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -146,8 +160,12 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -173,8 +191,12 @@
         "FHIR"
       ],
       "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "categorie": [
+        "PROJ"
+      ],
+      "domaine": [
+        "QualityResearchPublicHealth"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -200,7 +222,9 @@
       ],
       "tag": [],
       "categorie": [],
-      "domaine": [],
+      "domaine": [
+        "Pharmacy"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -224,9 +248,13 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
+      "tag": [
+        "CI-SIS"
+      ],
       "categorie": [],
-      "domaine": [],
+      "domaine": [
+        "PatientCareCoordination"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -250,7 +278,9 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
+      "tag": [
+        "CI-SIS"
+      ],
       "categorie": [],
       "domaine": [],
       "porteur": [
@@ -277,7 +307,9 @@
         "FHIR"
       ],
       "tag": [],
-      "categorie": [],
+      "categorie": [
+        "PROJ"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -304,7 +336,9 @@
       ],
       "tag": [],
       "categorie": [],
-      "domaine": [],
+      "domaine": [
+        "ITInfrastructure"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -328,9 +362,13 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
+      "tag": [
+        "CI-SIS"
+      ],
       "categorie": [],
-      "domaine": [],
+      "domaine": [
+        "ITInfrastructure"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -355,8 +393,12 @@
         "FHIR"
       ],
       "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "categorie": [
+        "PROJ"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -382,7 +424,9 @@
       ],
       "tag": [],
       "categorie": [],
-      "domaine": [],
+      "domaine": [
+        "Pharmacy"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -406,8 +450,12 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -433,7 +481,9 @@
         "FHIR"
       ],
       "tag": [],
-      "categorie": [],
+      "categorie": [
+        "MS"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -458,8 +508,12 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "MS"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -486,7 +540,9 @@
       ],
       "tag": [],
       "categorie": [],
-      "domaine": [],
+      "domaine": [
+        "ITInfrastructure"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -510,9 +566,15 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "HOP"
+      ],
+      "domaine": [
+        "Devices"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -537,8 +599,12 @@
         "FHIR"
       ],
       "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "categorie": [
+        "TLM"
+      ],
+      "domaine": [
+        "Devices"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -560,8 +626,12 @@
         "specification": "https://interop.esante.gouv.fr/ig/doctrine/"
       },
       "standard": [],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -584,8 +654,12 @@
         "specification": "https://interop.esante.gouv.fr/ig/document-core/"
       },
       "standard": [],
-      "tag": [],
-      "categorie": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -633,7 +707,9 @@
       },
       "standard": [],
       "tag": [],
-      "categorie": [],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -657,7 +733,9 @@
       },
       "standard": [],
       "tag": [],
-      "categorie": [],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -681,7 +759,9 @@
       },
       "standard": [],
       "tag": [],
-      "categorie": [],
+      "categorie": [
+        "PROJ"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -705,8 +785,12 @@
       },
       "standard": [],
       "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "categorie": [
+        "REF"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -729,7 +813,9 @@
       },
       "standard": [],
       "tag": [],
-      "categorie": [],
+      "categorie": [
+        "REF"
+      ],
       "domaine": [],
       "porteur": [
         {
@@ -754,9 +840,15 @@
       "standard": [
         "HL7v2"
       ],
-      "tag": [],
-      "categorie": [],
-      "domaine": [],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "IMG"
+      ],
+      "domaine": [
+        "Radiology"
+      ],
       "porteur": [
         {
           "name": "ANS",
@@ -780,7 +872,9 @@
       "standard": [
         "HL7v2"
       ],
-      "tag": [],
+      "tag": [
+        "CI-SIS"
+      ],
       "categorie": [],
       "domaine": [],
       "porteur": [
@@ -806,7 +900,9 @@
       "standard": [
         "HL7v2"
       ],
-      "tag": [],
+      "tag": [
+        "CI-SIS"
+      ],
       "categorie": [],
       "domaine": [],
       "porteur": [
