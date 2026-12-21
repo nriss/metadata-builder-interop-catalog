@@ -803,7 +803,8 @@
             "PointDeContact"
           ]
         }
-      ]
+      ],
+      "masque": true
     },
     {
       "titre": "Portabilité des Données LGC",
