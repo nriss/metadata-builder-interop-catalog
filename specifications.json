@@ -22,12 +22,15 @@
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -52,12 +55,15 @@
       "categorie": [
         "MS"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -89,7 +95,11 @@
         {
           "name": "ANS",
           "contact": "monserviceclient.annuaire@esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -108,14 +118,15 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -134,14 +145,15 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -166,12 +178,15 @@
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -190,7 +205,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
       "categorie": [
         "PROJ"
       ],
@@ -201,7 +215,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -220,8 +238,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
       "domaine": [
         "Pharmacy"
       ],
@@ -229,7 +245,11 @@
         {
           "name": "ANS",
           "contact": "monserviceclient.annuaire@esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -251,7 +271,6 @@
       "tag": [
         "CI-SIS"
       ],
-      "categorie": [],
       "domaine": [
         "PatientCareCoordination"
       ],
@@ -259,7 +278,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -281,13 +304,15 @@
       "tag": [
         "CI-SIS"
       ],
-      "categorie": [],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -306,16 +331,18 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
       "categorie": [
         "PROJ"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -334,8 +361,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
       "domaine": [
         "ITInfrastructure"
       ],
@@ -343,7 +368,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -365,7 +394,6 @@
       "tag": [
         "CI-SIS"
       ],
-      "categorie": [],
       "domaine": [
         "ITInfrastructure"
       ],
@@ -373,7 +401,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -392,7 +424,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
       "categorie": [
         "PROJ"
       ],
@@ -403,7 +434,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -422,8 +457,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
       "domaine": [
         "Pharmacy"
       ],
@@ -431,7 +464,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -456,12 +493,15 @@
       "categorie": [
         "PROJ"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -480,16 +520,18 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
       "categorie": [
         "MS"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -514,12 +556,15 @@
       "categorie": [
         "MS"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -538,8 +583,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
-      "categorie": [],
       "domaine": [
         "ITInfrastructure"
       ],
@@ -547,7 +590,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -579,7 +626,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -598,7 +649,6 @@
       "standard": [
         "FHIR"
       ],
-      "tag": [],
       "categorie": [
         "TLM"
       ],
@@ -609,7 +659,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -625,19 +679,21 @@
         "source": "https://github.com/ansforge/IG-doctrine-ci-sis",
         "specification": "https://interop.esante.gouv.fr/ig/doctrine/"
       },
-      "standard": [],
       "tag": [
         "CI-SIS"
       ],
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -653,19 +709,21 @@
         "source": "https://github.com/ansforge/interop-IG-metier-document-core",
         "specification": "https://interop.esante.gouv.fr/ig/document-core/"
       },
-      "standard": [],
       "tag": [
         "CI-SIS"
       ],
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -681,15 +739,15 @@
         "source": "https://github.com/ansforge/IG-documentation",
         "specification": "https://interop.esante.gouv.fr/ig/documentation/"
       },
-      "standard": [],
-      "tag": [],
-      "categorie": [],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -705,17 +763,18 @@
         "source": "https://github.com/ansforge/IG-modele-objets-sante",
         "specification": "https://interop.esante.gouv.fr/ig/mos/"
       },
-      "standard": [],
-      "tag": [],
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -731,17 +790,18 @@
         "source": "https://github.com/ansforge/IG-NOS",
         "specification": "https://interop.esante.gouv.fr/ig/nos/"
       },
-      "standard": [],
-      "tag": [],
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -757,17 +817,18 @@
         "source": "https://github.com/ansforge/IG-fhir-portabilite-lgc",
         "specification": "https://interop.esante.gouv.fr/ig/pdlgc/"
       },
-      "standard": [],
-      "tag": [],
       "categorie": [
         "PROJ"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -783,8 +844,6 @@
         "source": "https://github.com/ansforge/IG-securisation-transport-api-rest",
         "specification": "https://interop.esante.gouv.fr/ig/securisation-transport/"
       },
-      "standard": [],
-      "tag": [],
       "categorie": [
         "REF"
       ],
@@ -795,7 +854,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -811,17 +874,18 @@
         "source": "https://github.com/ansforge/IG-terminologie-de-sante",
         "specification": "https://interop.esante.gouv.fr/terminologies/"
       },
-      "standard": [],
-      "tag": [],
       "categorie": [
         "REF"
       ],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -853,7 +917,11 @@
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -875,13 +943,15 @@
       "tag": [
         "CI-SIS"
       ],
-      "categorie": [],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     },
@@ -903,13 +973,900 @@
       "tag": [
         "CI-SIS"
       ],
-      "categorie": [],
-      "domaine": [],
       "porteur": [
         {
           "name": "ANS",
           "contact": "https://esante.gouv.fr",
-          "type": []
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "ANEST-CR-ANEST - Compte-rendu d'anesthésie",
+      "description": "ANEST-CR-ANEST - Compte-rendu d'anesthésie",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "cissis.cda.fr.anest-cr-anest",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-compte-rendu-anesth%C3%A9sie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "ANEST"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique",
+      "description": "ANEST-CR-CPA - Compte-rendu de consultation pré-anesthésique",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "cissis.cda.fr.anest-cr-cpa",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-compte-rendu-consultation-pr%C3%A9-anesth%C3%A9sique"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "ANEST"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "AVC - Accident vasculaire cérébral",
+      "description": "AVC - Accident vasculaire cérébral",
+      "dateDernierePublication": "2025-09-18",
+      "identifiant": "cissis.cda.fr.avc",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "AVC"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale",
+      "description": "BIO-CR-BIO - Compte-rendu d'examens de biologie médicale",
+      "dateDernierePublication": "2026-04-14",
+      "identifiant": "cissis.cda.fr.bio-cr-bio",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "BIO"
+      ],
+      "domaine": [
+        "PathologyLaboratoryMedicine"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "BIO-TROD - Test rapide d'orientation diagnostique",
+      "description": "BIO-TROD - Test rapide d'orientation diagnostique",
+      "dateDernierePublication": "2026-11-10",
+      "identifiant": "cissis.cda.fr.bio-trod",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-bio-trod"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "BIO"
+      ],
+      "domaine": [
+        "PathologyLaboratoryMedicine"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CANCER-CR-GM - Compte-rendu de génétique moléculaire",
+      "description": "CANCER-CR-GM - Compte-rendu de génétique moléculaire",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "cissis.cda.fr.cancer-cr-gm",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cr-gm-compte-rendu-de-genetique-moleculaire"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie",
+      "description": "CANCER-D2LM - Dématérialisation de la seconde lecture de mammographie",
+      "dateDernierePublication": "2025-03-12",
+      "identifiant": "cissis.cda.fr.cancer-d2lm",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cancer-d2lm-dematerialisation-de-la-seconde-lecture-de-mammographie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire",
+      "description": "CANCER-FRCP - Fiche de réunion de concertation pluridisciplinaire",
+      "dateDernierePublication": "2025-08-27",
+      "identifiant": "cissis.cda.fr.cancer-frcp",
+      "version": "2025.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-frcp-fiche-de-reunion-de-concertation-pluridisciplinaire"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CANCER-PPS - Programme personnalisé de soins en cancérologie",
+      "description": "CANCER-PPS - Programme personnalisé de soins en cancérologie",
+      "dateDernierePublication": "2025-08-27",
+      "identifiant": "cissis.cda.fr.cancer-pps",
+      "version": "2025.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie",
+      "description": "CARD-F-PRC - Cardiologie : Fiches patient à risque en cardiologie",
+      "dateDernierePublication": "2025-03-25",
+      "identifiant": "cissis.cda.fr.card-f-prc",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-card-f-prc-cardiologie-fiches-patient-risque-en-cardiologie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CARD"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CNAM-HR - Données de remboursement",
+      "description": "CNAM-HR - Données de remboursement",
+      "dateDernierePublication": "2024-05-17",
+      "identifiant": "cissis.cda.fr.cnam-hr",
+      "version": "2021.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cnam-hr-historique-des-remboursements"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REMB"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CSE-CS24 - 3ème certificat de santé de l'enfant",
+      "description": "CSE-CS24 - 3ème certificat de santé de l'enfant",
+      "dateDernierePublication": "2026-09-04",
+      "identifiant": "cissis.cda.fr.cse-cs24",
+      "version": "2025.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CSE-CS8 - 1er certificat de santé de l'enfant",
+      "description": "CSE-CS8 - 1er certificat de santé de l'enfant",
+      "dateDernierePublication": "2026-07-23",
+      "identifiant": "cissis.cda.fr.cse-cs8",
+      "version": "2026.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CSE-CS9 - 2ème certificat de santé de l'enfant",
+      "description": "CSE-CS9 - 2ème certificat de santé de l'enfant",
+      "dateDernierePublication": "2026-07-23",
+      "identifiant": "cissis.cda.fr.cse-cs9",
+      "version": "2025.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "CSE-MDE - Mesures de l'enfant",
+      "description": "CSE-MDE - Mesures de l'enfant",
+      "dateDernierePublication": "2023-03-07",
+      "identifiant": "cissis.cda.fr.cse-mde",
+      "version": "2023.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cse-mesures-de-lenfant"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "DLU - Dossier de liaison d'urgence",
+      "description": "DLU - Dossier de liaison d'urgence",
+      "dateDernierePublication": "2025-11-18",
+      "identifiant": "cissis.cda.fr.dlu",
+      "version": "2025.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-dlu-dossier-de-liaison-durgence"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "eDisp-MED - eDispensation de médicaments",
+      "description": "eDisp-MED - eDispensation de médicaments",
+      "dateDernierePublication": "2024-11-21",
+      "identifiant": "cissis.cda.fr.edisp-med",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-edispensation-de-medicaments"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "DISP"
+      ],
+      "domaine": [
+        "Pharmacy"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
+      "description": "eP-MED-DM - ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
+      "dateDernierePublication": "2024-11-18",
+      "identifiant": "cissis.cda.fr.ep-med-dm",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-eprescription-de-produits-de-sante-medicaments-etou-dispositifs-medicaux"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "DISP"
+      ],
+      "domaine": [
+        "Pharmacy"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "IDL - Informations de liaison",
+      "description": "IDL - Informations de liaison",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "cissis.cda.fr.idl",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-idl-informations-de-liaison"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "IMG-CR-IMG - Compte-rendu d'imagerie",
+      "description": "IMG-CR-IMG - Compte-rendu d'imagerie",
+      "dateDernierePublication": "2025-12-12",
+      "identifiant": "cissis.cda.fr.img-cr-img",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-imagerie-cr-imagerie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "IMG"
+      ],
+      "domaine": [
+        "Radiology"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "IMG-DA-IMG - Demande d'actes d'imagerie",
+      "description": "IMG-DA-IMG - Demande d'actes d'imagerie",
+      "dateDernierePublication": "2024-02-20",
+      "identifiant": "cissis.cda.fr.img-da-img",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-img-demande-dactes-dimagerie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "IMG"
+      ],
+      "domaine": [
+        "Radiology"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "IPS-FR - Synthèse médicale",
+      "description": "IPS-FR - Synthèse médicale",
+      "dateDernierePublication": "2025-10-13",
+      "identifiant": "cissis.cda.fr.ips-fr",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-synthese-medicale"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Modèles de contenus CDA",
+      "description": "Modèles de contenus CDA",
+      "dateDernierePublication": "2026-12-17",
+      "identifiant": "cissis.cda.fr.modeles-contenus",
+      "version": "3.20",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "OBP - Obstétrique et périnatalité",
+      "description": "OBP - Obstétrique et périnatalité",
+      "dateDernierePublication": "2024-01-03",
+      "identifiant": "cissis.cda.fr.obp",
+      "version": "2024.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-obp-obstetrique-et-perinatalite"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "OBP"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "OPH-BRE - Ophtalmologie - Bilan de réfraction",
+      "description": "OPH-BRE - Ophtalmologie - Bilan de réfraction",
+      "dateDernierePublication": "2022-12-21",
+      "identifiant": "cissis.cda.fr.oph-bre",
+      "version": "2022.02",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-oph-bre"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "OPH"
+      ],
+      "domaine": [
+        "EyeCare"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "OPH-CR-RTN - Compte-rendu de rétinographie",
+      "description": "OPH-CR-RTN - Compte-rendu de rétinographie",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "cissis.cda.fr.oph-cr-rtn",
+      "version": "2022.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-oph-cr-rtn-compte-rendu-de-retinographie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "OPH"
+      ],
+      "domaine": [
+        "EyeCare"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "SDM-MR - Set de données - maladies rares",
+      "description": "SDM-MR - Set de données - maladies rares",
+      "dateDernierePublication": "2025-12-10",
+      "identifiant": "cissis.cda.fr.sdm-mr",
+      "version": "2025.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-sdm-mr-set-de-donnees-minimum-maladies-rares"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Structuration minimale des documents de santé",
+      "description": "Structuration minimale des documents de santé",
+      "dateDernierePublication": "2026-05-05",
+      "identifiant": "cissis.cda.fr.structuration-minimale",
+      "version": "1.16.8",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-structuration-minimale-de-documents-de-sante"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "TLM - Télémédecine",
+      "description": "TLM - Télémédecine",
+      "dateDernierePublication": "2026-05-05",
+      "identifiant": "cissis.cda.fr.tlm",
+      "version": "2026.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-tlm-telemedecine"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "TLM"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "VAC - Vaccination",
+      "description": "VAC - Vaccination",
+      "dateDernierePublication": "2026-03-02",
+      "identifiant": "cissis.cda.fr.vac",
+      "version": "2023.01",
+      "liens": {
+        "specification": "https://esante.gouv.fr/node/12535"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "VAC"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
         }
       ]
     }
