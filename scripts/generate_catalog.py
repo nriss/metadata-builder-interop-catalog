@@ -9,15 +9,17 @@ Règles :
   s'il n'existe que des pré-versions (ballot, ci-build...), la plus haute pré-version est retenue ;
 - chaque IG est complété par son package-list.json (titre, introduction, ci-build, dépôt déduit) ;
 - les champs encore absents sont laissés vides (null pour une valeur, [] pour une liste) ;
-- aucune dépendance : bibliothèque standard uniquement.
+- le fichier de supplément (input/data/catalogue-supplement.yml) complète ou remplace les valeurs automatiques ;
+- dépendance unique : PyYAML (pip install pyyaml), pour lire le supplément.
 
-Usage : python3 scripts/generate_catalog.py [-o sortie.json]
+Usage : python3 scripts/generate_catalog.py [-o sortie.json] [-s supplement.yml]
 """
 import argparse
 import json
 import re
 import sys
 import urllib.request
+import os
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -169,9 +171,44 @@ def build(items):
     return {"resourceType": RESOURCE_TYPE, "specifications": specs}
 
 
+DEFAULT_SUPPLEMENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "input", "data", "catalogue-supplement.yml")
+SUPPLEMENT_FIELDS = {"titre", "description", "dateDernierePublication", "version", "liens", "standard",
+                     "tag", "categorie", "domaine", "porteur", "masque"}
+
+
+def is_empty(value):
+    return value is None or value == [] or value == ""
+
+
+def apply_supplement(catalog, path):
+    """Fusionne le supplément : une valeur non vide du supplément remplace la valeur automatique.
+
+    `liens` est fusionné clé par clé. Les entrées vides ne modifient rien."""
+    import yaml  # PyYAML : importé ici pour que le reste du script n'en dépende pas
+
+    with open(path, encoding="utf-8") as f:
+        supplement = (yaml.safe_load(f) or {}).get("specifications") or {}
+    by_id = {s["identifiant"]: s for s in catalog["specifications"]}
+    for ident, extra in supplement.items():
+        spec = by_id.get(ident)
+        if spec is None:
+            print(f"AVERTISSEMENT: supplément : identifiant inconnu des flux : {ident}", file=sys.stderr)
+            continue
+        for key, value in (extra or {}).items():
+            if key not in SUPPLEMENT_FIELDS:
+                print(f"AVERTISSEMENT: supplément : champ inconnu {key} pour {ident}", file=sys.stderr)
+            elif key == "liens":
+                spec["liens"].update({k: v for k, v in value.items() if not is_empty(v)})
+            elif not is_empty(value):
+                spec[key] = value
+    print(f"Supplément appliqué : {len(supplement)} entrées ({path})", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("-o", "--output", default="specifications.json")
+    ap.add_argument("-s", "--supplement", default=DEFAULT_SUPPLEMENT,
+                    help="fichier de supplément YAML (ignoré s'il n'existe pas)")
     args = ap.parse_args()
     items = []
     for url in FEEDS:
@@ -179,6 +216,10 @@ def main():
         print(f"{url}: {len(found)} entrées", file=sys.stderr)
         items.extend(found)
     catalog = build(items)
+    if os.path.exists(args.supplement):
+        apply_supplement(catalog, args.supplement)
+    else:
+        print(f"Pas de supplément ({args.supplement})", file=sys.stderr)
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=2)
         f.write("\n")

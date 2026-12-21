@@ -1,6 +1,6 @@
 name: Génération du catalogue (specifications.json)
 
-# Interroge les package-feed.xml et publie specifications.json sur la branche dédiée `catalog-data`.
+# Interroge les package-feed.xml, applique le supplément (input/data/catalogue-supplement.yml) et publie specifications.json sur la branche dédiée `catalog-data`.
 on:
   schedule:
     - cron: '0 5 * * *' # tous les jours à 05:00 UTC
@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - scripts/generate_catalog.py
+      - input/data/catalogue-supplement.yml
       - .github/workflows/generate-catalog.yml
 
 permissions:
@@ -26,6 +27,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Installe PyYAML
+        run: pip install pyyaml
 
       - name: Génère specifications.json
         run: python3 scripts/generate_catalog.py -o "$RUNNER_TEMP/specifications.json"

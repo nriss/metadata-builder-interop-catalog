@@ -6,7 +6,7 @@
 
 Cette page recense, pour chaque élément du modèle logique [`SpecificationMetadata`](https://nriss.github.io/metadata-interop-catalog/main/ig/StructureDefinition-specification-metadata.html), ce que le [script de génération](https://github.com/nriss/metadata-builder-interop-catalog/blob/main/scripts/generate_catalog.py) obtient des `package-feed.xml` et ce qui doit être ajouté ailleurs, dans le fichier annexe prévu à l'étape suivante.
 
-Le fichier généré, `specifications.json`, est publié par le workflow [Génération du catalogue](https://github.com/nriss/metadata-builder-interop-catalog/actions/workflows/generate-catalog.yml) sur la branche [`catalog-data`](https://github.com/nriss/metadata-builder-interop-catalog/tree/catalog-data). Les éléments absents des flux y sont laissés vides : `null` pour une valeur, `[]` pour une liste.
+Le fichier généré, `specifications.json`, est publié par le workflow [Génération du catalogue](https://github.com/nriss/metadata-builder-interop-catalog/actions/workflows/generate-catalog.yml) sur la branche [`catalog-data`](https://github.com/nriss/metadata-builder-interop-catalog/tree/catalog-data). Le script y applique d'abord le fichier de supplément `input/data/catalogue-supplement.yml` (une valeur non vide du supplément remplace la valeur automatique ; `liens` est fusionné clé par clé). Les éléments absents des flux et du supplément sont laissés vides : `null` pour une valeur, `[]` pour une liste.
 
 #### Ce que contiennent les sources
 
@@ -31,9 +31,9 @@ Chaque `<item>` du flux fournit uniquement : `title` (`<identifiant du package>#
 | `liens.historique` | 0..1 | Renseigné | `<liens.specification>history.html` : page d'historique standard de tout IG publié (ex. [mss](https://interop.esante.gouv.fr/ig/fhir/mss/history.html)) ; les 32 URLs répondaient en HTTP 200 au 21/12/2026 | |
 | `liens.ciBuild` | 0..1 | Renseigné | `path` de l'entrée `current` (ci-build) du `package-list.json` | |
 | `liens.source` | 0..1 | Renseigné, à vérifier | **Déduit** de l'URL du ci-build `https://<org>.github.io/<repo>/…` → `https://github.com/<org>/<repo>`. Faux si l'IG est un sous-dossier d'un dépôt (ex. `sas` : dépôt `IG-fhir`) | Confirmer l'URL du dépôt de chaque spécification |
-| `tag` | 0..* | **Manquant** | Aucune information dans les flux | Rattachement à un ensemble de référence (ex. CI-SIS) |
-| `categorie` | 0..* | **Manquant** | Aucune information dans les flux | Catégories métier (Biologie, Imagerie, Vaccination, etc.) |
-| `domaine` | 0..* | **Manquant** | Aucune information dans les flux | Domaines HL7 ou IHE |
+| `tag` | 0..* | Partiel (supplément) | Aucune information dans les flux. Première proposition dans [`catalogue-supplement.yml`](https://github.com/nriss/metadata-builder-interop-catalog/blob/main/input/data/catalogue-supplement.yml), fusionnée par le script ; liste vide quand rien de vraisemblable | Validation par les porteurs et complétion : Rattachement à un ensemble de référence (ex. CI-SIS) |
+| `categorie` | 0..* | Partiel (supplément) | Aucune information dans les flux. Première proposition dans [`catalogue-supplement.yml`](https://github.com/nriss/metadata-builder-interop-catalog/blob/main/input/data/catalogue-supplement.yml), fusionnée par le script ; liste vide quand rien de vraisemblable | Validation par les porteurs et complétion : Catégories métier (Biologie, Imagerie, Vaccination, etc.) |
+| `domaine` | 0..* | Partiel (supplément) | Aucune information dans les flux. Première proposition dans [`catalogue-supplement.yml`](https://github.com/nriss/metadata-builder-interop-catalog/blob/main/input/data/catalogue-supplement.yml), fusionnée par le script ; liste vide quand rien de vraisemblable | Validation par les porteurs et complétion : Domaines HL7 ou IHE |
 | `masque` | 0..1 | Non généré | Élément optionnel, absent du JSON : la spécification est affichée par défaut | Masquer les packages qui ne sont pas des spécifications (voir ci-dessous) |
 
 #### Points d'attention constatés
