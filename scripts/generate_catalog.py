@@ -7,7 +7,7 @@ Règles :
 - une entrée par package (identifiant) présent dans au moins un flux ;
 - la version retenue est la plus haute version stable (semver, sans suffixe de pré-release) ;
   s'il n'existe que des pré-versions (ballot, ci-build...), la plus haute pré-version est retenue ;
-- chaque IG est complété par son package-list.json (titre, introduction, ci-build, changements, dépôt déduit) ;
+- chaque IG est complété par son package-list.json (titre, introduction, ci-build, dépôt déduit) ;
 - les champs encore absents sont laissés vides (null pour une valeur, [] pour une liste) ;
 - aucune dépendance : bibliothèque standard uniquement.
 
@@ -126,8 +126,6 @@ def enrich(spec, plist):
     if ci and ci.get("path"):
         spec["liens"]["ciBuild"] = clean_url(ci["path"])
         spec["liens"]["source"] = github_repo_url(spec["liens"]["ciBuild"])
-    if entry and entry.get("changes") and entry.get("path"):
-        spec["liens"]["historique"] = clean_url(entry["path"].rstrip("/") + "/" + entry["changes"])
 
 
 def build(items):
@@ -143,6 +141,7 @@ def build(items):
     specs = []
     for pkg in sorted(best):
         it = best[pkg][1]
+        base = spec_url(it["link"], it["version"])
         standard = next((s for p, s in STANDARD_BY_PREFIX.items() if pkg.startswith(p)), None)
         specs.append({
             "titre": None,
@@ -151,10 +150,10 @@ def build(items):
             "identifiant": pkg,
             "version": it["version"],
             "liens": {
-                "historique": None,
+                "historique": base + "history.html" if base else None,  # page standard de tout IG publié
                 "ciBuild": None,
                 "source": None,
-                "specification": spec_url(it["link"], it["version"]),
+                "specification": base,
             },
             "standard": [standard] if standard else [],
             "tag": [],
