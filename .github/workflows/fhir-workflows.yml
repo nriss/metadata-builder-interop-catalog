@@ -2,6 +2,8 @@ name: Workflow CI-build (GitHub pages)
 on:
   workflow_call:
   push:
+    branches-ignore:
+      - catalog-data # branche de données (specifications.json), sans IG à construire
   workflow_dispatch:
 
 # Annule tout run ci-build précédent encore en cours sur la même branche/PR

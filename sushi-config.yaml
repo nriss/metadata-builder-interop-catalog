@@ -42,6 +42,8 @@ parameters: #Parameters list - https://build.fhir.org/ig/FHIR/fhir-tools-ig/Code
 pages:
     index.md:
         title: Accueil
+    donnees-manquantes.md:
+        title: Données manquantes dans les package-feed
     change-log.md:
         title: Historique des versions
     translationinfo.md:
@@ -49,6 +51,7 @@ pages:
 
 menu:
     Accueil: index.html
+    Données manquantes: donnees-manquantes.html
     Ressources de conformité: artifacts.html
     "Métadonnées (IG source)": new-tab https://nriss.github.io/metadata-interop-catalog/main/ig/
     Documentation: new-tab https://interop.esante.gouv.fr/ig/documentation/

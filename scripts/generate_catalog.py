@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Génère le fichier d'agrégation SpecificationMetadataList à partir des package-feed.xml.
+
+Modèle : https://nriss.github.io/metadata-interop-catalog/main/ig/ (SpecificationMetadataList).
+
+Règles :
+- une entrée par package (identifiant) présent dans au moins un flux ;
+- la version retenue est la plus haute version stable (semver, sans suffixe de pré-release) ;
+  s'il n'existe que des pré-versions (ballot, ci-build...), la plus haute pré-version est retenue ;
+- les champs absents des flux sont laissés vides (null pour une valeur, [] pour une liste) ;
+- aucune dépendance : bibliothèque standard uniquement.
+
+Usage : python3 scripts/generate_catalog.py [-o sortie.json]
+"""
+import argparse
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+FEEDS = [
+    "https://interop.esante.gouv.fr/package-feed.xml",
+    "https://interop.esante.gouv.fr/ig/package-feed.xml",
+    "https://interop.esante.gouv.fr/ig/fhir/package-feed.xml",
+    "https://interop.esante.gouv.fr/ig/cda/package-feed.xml",
+    "https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml",
+]
+RESOURCE_TYPE = (
+    "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/"
+    "StructureDefinition/specification-metadata-list"
+)
+NS_DC = "{http://purl.org/dc/elements/1.1/}"
+SEMVER = re.compile(r"^(\d+)\.(\d+)(?:\.(\d+))?(?:-([0-9A-Za-z.-]+))?(?:\+.*)?$")
+# standard déduit du préfixe de l'identifiant de package ; ans.fr.* est ambigu (modèle métier, terminologies...)
+STANDARD_BY_PREFIX = {"ans.fhir.fr.": "FHIR", "ans.cda.fr.": "CDA", "ans.hl7v2.fr.": "HL7v2"}
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "metadata-builder-interop-catalog"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def semver_key(version):
+    """Clé de tri : une version stable l'emporte toujours sur une pré-release, puis semver."""
+    m = SEMVER.match(version)
+    if not m:
+        return None
+    major, minor, patch, pre = m.groups()
+    nums = (int(major), int(minor), int(patch or 0))
+    return (1 if pre is None else 0, nums, pre or "")
+
+
+def parse_feed(url, xml_bytes):
+    root = ET.fromstring(xml_bytes)
+    for item in root.iter("item"):
+        title = (item.findtext("title") or "").strip()
+        if "#" not in title:
+            continue
+        pkg, version = title.split("#", 1)
+        link = (item.findtext("link") or "").strip()
+        pub = item.findtext("pubDate")
+        yield {
+            "id": pkg,
+            "version": version,
+            "description": (item.findtext("description") or "").strip() or None,
+            "link": link,
+            "creator": (item.findtext(NS_DC + "creator") or "").strip() or None,
+            "date": parsedate_to_datetime(pub).date().isoformat() if pub else None,
+            "feed": url,
+        }
+
+
+def spec_url(link, version):
+    """https://…/mss/0.1.0/package.tgz -> https://…/mss/ (sans numéro de version)."""
+    m = re.match(r"^(.*/)([^/]+)/package\.tgz$", link)
+    if not m:
+        return None
+    if m.group(2) != version:
+        print(f"AVERTISSEMENT: version du titre ({version}) différente de celle du lien ({link})", file=sys.stderr)
+    return m.group(1)
+
+
+def build(items):
+    best = {}
+    for it in items:
+        key = semver_key(it["version"])
+        if key is None:
+            print(f"AVERTISSEMENT: version non semver ignorée : {it['id']}#{it['version']}", file=sys.stderr)
+            continue
+        cur = best.get(it["id"])
+        if cur is None or key > cur[0]:
+            best[it["id"]] = (key, it)
+    specs = []
+    for pkg in sorted(best):
+        it = best[pkg][1]
+        standard = next((s for p, s in STANDARD_BY_PREFIX.items() if pkg.startswith(p)), None)
+        specs.append({
+            "titre": None,
+            "description": it["description"],
+            "dateDernierePublication": it["date"],
+            "identifiant": pkg,
+            "version": it["version"],
+            "liens": {
+                "historique": None,
+                "ciBuild": None,
+                "source": None,
+                "specification": spec_url(it["link"], it["version"]),
+            },
+            "standard": [standard] if standard else [],
+            "tag": [],
+            "categorie": [],
+            "domaine": [],
+            "porteur": [{"name": it["creator"], "contact": None, "type": []}] if it["creator"] else [],
+        })
+    return {"resourceType": RESOURCE_TYPE, "specifications": specs}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("-o", "--output", default="specifications.json")
+    args = ap.parse_args()
+    items = []
+    for url in FEEDS:
+        found = list(parse_feed(url, fetch(url)))
+        print(f"{url}: {len(found)} entrées", file=sys.stderr)
+        items.extend(found)
+    catalog = build(items)
+    with open(args.output, "w", encoding="utf-8") as f:
+        json.dump(catalog, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"{len(catalog['specifications'])} spécifications écrites dans {args.output}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

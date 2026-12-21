@@ -1,0 +1,63 @@
+name: Génération du catalogue (specifications.json)
+
+# Interroge les package-feed.xml et publie specifications.json sur la branche dédiée `catalog-data`.
+on:
+  schedule:
+    - cron: '0 5 * * *' # tous les jours à 05:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate_catalog.py
+      - .github/workflows/generate-catalog.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-catalog
+  cancel-in-progress: false
+
+env:
+  DATA_BRANCH: catalog-data
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Génère specifications.json
+        run: python3 scripts/generate_catalog.py -o "$RUNNER_TEMP/specifications.json"
+
+      - name: Vérifie le JSON généré
+        run: |
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open(os.environ["RUNNER_TEMP"] + "/specifications.json", encoding="utf-8"))
+          assert d["specifications"], "aucune spécification générée"
+          print(len(d["specifications"]), "spécifications")
+          PY
+
+      - name: Publie sur la branche ${{ env.DATA_BRANCH }}
+        run: |
+          set -e
+          REMOTE="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir "$RUNNER_TEMP/data" && cd "$RUNNER_TEMP/data"
+          git init -q
+          git remote add origin "$REMOTE"
+          if git fetch -q --depth=1 origin "$DATA_BRANCH"; then
+            git checkout -q -B "$DATA_BRANCH" FETCH_HEAD
+          else
+            git checkout -q --orphan "$DATA_BRANCH"   # première exécution : branche sans historique commun avec main
+          fi
+          cp "$RUNNER_TEMP/specifications.json" specifications.json
+          git add specifications.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement dans specifications.json"
+            exit 0
+          fi
+          git commit -q -m "Mise à jour de specifications.json ($(date -u +%F))"
+          git push origin "$DATA_BRANCH"
