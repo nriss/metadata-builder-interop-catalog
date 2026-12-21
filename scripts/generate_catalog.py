@@ -7,7 +7,8 @@ Règles :
 - une entrée par package (identifiant) présent dans au moins un flux ;
 - la version retenue est la plus haute version stable (semver, sans suffixe de pré-release) ;
   s'il n'existe que des pré-versions (ballot, ci-build...), la plus haute pré-version est retenue ;
-- les champs absents des flux sont laissés vides (null pour une valeur, [] pour une liste) ;
+- chaque IG est complété par son package-list.json (titre, introduction, ci-build, changements, dépôt déduit) ;
+- les champs encore absents sont laissés vides (null pour une valeur, [] pour une liste) ;
 - aucune dépendance : bibliothèque standard uniquement.
 
 Usage : python3 scripts/generate_catalog.py [-o sortie.json]
@@ -83,6 +84,52 @@ def spec_url(link, version):
     return m.group(1)
 
 
+def clean_url(url):
+    """Normalise les doubles « / » (hors « https:// »)."""
+    return re.sub(r"(?<!:)/{2,}", "/", url) if url else None
+
+
+def fetch_package_list(base_url):
+    """Télécharge <base>package-list.json ; retourne None (avec avertissement) en cas d'erreur."""
+    url = base_url + "package-list.json"
+    try:
+        return json.loads(fetch(url))
+    except Exception as e:  # réseau, HTTP, JSON invalide : on garde les valeurs du flux
+        print(f"AVERTISSEMENT: package-list.json inaccessible ({url}) : {e}", file=sys.stderr)
+        return None
+
+
+def github_repo_url(ci_build):
+    """https://<org>.github.io/<repo>/... -> https://github.com/<org>/<repo> (valeur déduite)."""
+    m = re.match(r"^https://([^./]+)\.github\.io/([^/]+)/", (ci_build or "") + "/")
+    return f"https://github.com/{m.group(1)}/{m.group(2)}" if m else None
+
+
+def enrich(spec, plist):
+    """Complète une spécification avec les informations du package-list.json de l'IG."""
+    pkg, version = spec["identifiant"], spec["version"]
+    if plist.get("package-id") not in (None, pkg):
+        print(f"AVERTISSEMENT: package-id {plist.get('package-id')} différent de {pkg}", file=sys.stderr)
+    entries = plist.get("list", [])
+    entry = next((e for e in entries if e.get("version") == version), None)
+    ci = next((e for e in entries if e.get("version") == "current"), None)
+    current = next((e for e in entries if e.get("current")), None)
+    if current and current.get("version") != version:
+        print(f"AVERTISSEMENT: {pkg} : version courante du package-list ({current.get('version')}) "
+              f"différente de la version retenue ({version})", file=sys.stderr)
+    if plist.get("title"):
+        spec["titre"] = plist["title"].strip()
+    if plist.get("introduction"):
+        spec["description"] = plist["introduction"].strip()
+    if not spec["dateDernierePublication"] and entry and entry.get("date"):
+        spec["dateDernierePublication"] = entry["date"]
+    if ci and ci.get("path"):
+        spec["liens"]["ciBuild"] = clean_url(ci["path"])
+        spec["liens"]["source"] = github_repo_url(spec["liens"]["ciBuild"])
+    if entry and entry.get("changes") and entry.get("path"):
+        spec["liens"]["historique"] = clean_url(entry["path"].rstrip("/") + "/" + entry["changes"])
+
+
 def build(items):
     best = {}
     for it in items:
@@ -115,6 +162,11 @@ def build(items):
             "domaine": [],
             "porteur": [{"name": it["creator"], "contact": None, "type": []}] if it["creator"] else [],
         })
+    for spec in specs:
+        if spec["liens"]["specification"]:
+            plist = fetch_package_list(spec["liens"]["specification"])
+            if plist:
+                enrich(spec, plist)
     return {"resourceType": RESOURCE_TYPE, "specifications": specs}
 
 
