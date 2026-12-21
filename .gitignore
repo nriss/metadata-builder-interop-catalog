@@ -37,3 +37,4 @@ target/*
 .mvn/wrapper/maven-wrapper.jar
 
 /translations/*
+__pycache__/

@@ -9,7 +9,8 @@ Règles :
   s'il n'existe que des pré-versions (ballot, ci-build...), la plus haute pré-version est retenue ;
 - chaque IG est complété par sa ressource ImplementationGuide-<id>.json (titre, description, contact)
   et par son package-list.json (uniquement pour le ci-build, absent de l'ImplementationGuide, et le dépôt déduit) ;
-- les champs encore absents sont laissés vides (null pour une valeur, [] pour une liste) ;
+- les champs encore absents sont omis du JSON (pas de null ni de tableau vide, comme l'exige le JSON FHIR) ;
+- la section `ajouts` du supplément ajoute des spécifications sans flux (contrôle des champs obligatoires) ;
 - le fichier de supplément (input/data/catalogue-supplement.yml) complète ou remplace les valeurs automatiques ;
 - dépendance unique : PyYAML (pip install pyyaml), pour lire le supplément.
 
@@ -223,7 +224,9 @@ def apply_supplement(catalog, path):
     import yaml  # PyYAML : importé ici pour que le reste du script n'en dépende pas
 
     with open(path, encoding="utf-8") as f:
-        supplement = (yaml.safe_load(f) or {}).get("specifications") or {}
+        content = yaml.safe_load(f) or {}
+    supplement = content.get("specifications") or {}
+    ajouts = content.get("ajouts") or {}
     by_id = {s["identifiant"]: s for s in catalog["specifications"]}
     for ident, extra in supplement.items():
         spec = by_id.get(ident)
@@ -238,6 +241,77 @@ def apply_supplement(catalog, path):
             elif not is_empty(value):
                 spec[key] = value
     print(f"Supplément appliqué : {len(supplement)} entrées ({path})", file=sys.stderr)
+
+    apply_ajouts(catalog, by_id, ajouts)
+    apply_defauts(catalog, (content.get("defauts") or {}).get("porteur") or [])
+
+
+def apply_defauts(catalog, porteurs):
+    """Porteurs par défaut (section `defauts.porteur` du supplément), appliqués à toutes les spécifications.
+
+    Un porteur de même nom sans rôle reçoit les rôles par défaut (son contact est conservé) ;
+    une spécification sans aucun porteur reçoit les porteurs par défaut. Les valeurs explicites priment."""
+    for spec in catalog["specifications"]:
+        for default in porteurs:
+            existing = next((p for p in spec["porteur"] if p.get("name") == default.get("name")), None)
+            if existing is not None:
+                if is_empty(existing.get("type")):
+                    existing["type"] = list(default.get("type") or [])
+                if is_empty(existing.get("contact")):
+                    existing["contact"] = default.get("contact")
+            elif not spec["porteur"]:
+                spec["porteur"].append({"name": default.get("name"), "contact": default.get("contact"),
+                                        "type": list(default.get("type") or [])})
+    print(f"Porteurs par défaut appliqués : {len(porteurs)}", file=sys.stderr)
+
+
+REQUIRED_AJOUT_FIELDS = ("titre", "description", "version", "dateDernierePublication")
+
+
+def apply_ajouts(catalog, by_id, ajouts):
+    """Ajoute les spécifications absentes des flux (ex. volets CDA publiés en PDF), saisies à la main.
+
+    Les champs obligatoires du modèle sont contrôlés : une erreur arrête la génération."""
+    errors = []
+    for ident, extra in ajouts.items():
+        extra = extra or {}
+        if ident in by_id:
+            print(f"AVERTISSEMENT: ajout ignoré, identifiant déjà présent : {ident}", file=sys.stderr)
+            continue
+        missing = [f for f in REQUIRED_AJOUT_FIELDS if is_empty(extra.get(f))]
+        if is_empty((extra.get("liens") or {}).get("specification")):
+            missing.append("liens.specification")
+        if missing:
+            errors.append(f"ajout {ident} : champ(s) obligatoire(s) manquant(s) : {', '.join(missing)}")
+            continue
+        spec = {
+            "titre": None, "description": None, "dateDernierePublication": None,
+            "identifiant": ident, "version": None,
+            "liens": {"historique": None, "ciBuild": None, "source": None, "specification": None},
+            "standard": [], "tag": [], "categorie": [], "domaine": [], "porteur": [],
+        }
+        for key, value in extra.items():
+            if key not in SUPPLEMENT_FIELDS:
+                print(f"AVERTISSEMENT: ajout : champ inconnu {key} pour {ident}", file=sys.stderr)
+            elif key == "liens":
+                spec["liens"].update(value)
+            else:
+                spec[key] = value
+        catalog["specifications"].append(spec)
+        by_id[ident] = spec
+    if errors:
+        sys.exit("ERREUR:\n  " + "\n  ".join(errors))
+    print(f"Ajouts manuels : {len(ajouts)} entrées", file=sys.stderr)
+
+
+def prune(value):
+    """Supprime récursivement les null, listes et objets vides : en JSON FHIR, une valeur absente est omise."""
+    if isinstance(value, dict):
+        pruned = {k: prune(v) for k, v in value.items()}
+        return {k: v for k, v in pruned.items() if not is_empty(v) and v != {}}
+    if isinstance(value, list):
+        return [v for v in (prune(i) for i in value) if not is_empty(v) and v != {}]
+    return value
 
 
 def main():
@@ -256,6 +330,8 @@ def main():
         apply_supplement(catalog, args.supplement)
     else:
         print(f"Pas de supplément ({args.supplement})", file=sys.stderr)
+    catalog["specifications"].sort(key=lambda sp: sp["identifiant"])
+    catalog = prune(catalog)  # JSON FHIR : pas de null ni de tableau vide
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=2)
         f.write("\n")

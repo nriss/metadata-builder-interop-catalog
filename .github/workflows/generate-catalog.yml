@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - scripts/generate_catalog.py
+      - scripts/validate_catalog.sh
       - input/data/catalogue-supplement.yml
       - .github/workflows/generate-catalog.yml
 
@@ -33,6 +34,24 @@ jobs:
 
       - name: Génère specifications.json
         run: python3 scripts/generate_catalog.py -o "$RUNNER_TEMP/specifications.json"
+
+      - name: Valide avec le validateur FHIR (modèle logique)
+        # Non bloquant : il reste des données manquantes du modèle (ex. porteur.type) ; le rapport est dans le résumé du job.
+        continue-on-error: true
+        run: |
+          set +e
+          scripts/validate_catalog.sh "$RUNNER_TEMP/specifications.json" "$RUNNER_TEMP/validator"
+          STATUS=$?
+          {
+            echo "### Validation de specifications.json (modèle logique SpecificationMetadataList)"
+            echo
+            echo "Erreurs par type :"
+            echo '```'
+            grep 'Error -' "$RUNNER_TEMP/validator/report.txt" | sed -E 's/^\[[0-9, ]+\] [^:]*: //; s/\(from .*//' | sort | uniq -c | sort -rn
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          [ "$STATUS" -eq 0 ] || echo "::warning title=Validation FHIR::specifications.json n'est pas entièrement conforme au modèle logique (voir le résumé du job)"
+          exit "$STATUS"
 
       - name: Vérifie le JSON généré
         run: |
